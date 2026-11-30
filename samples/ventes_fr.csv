@@ -1,0 +1,801 @@
+id_commande;date_commande;region;categorie;canal;quantite;prix_unitaire;remise;chiffre_affaires;age_client;satisfaction;email_client;pays
+CMD-100000;2024-03-03;Île-de-France;Mode;Partenaire;3;20,26;0,15;51,66;21,0;4,1;client720@exemple.fr;France
+CMD-100001;2025-06-25;Nouvelle-Aquitaine;Maison;Web;4;32,31;0,0;129,24;24,0;3,8;client107@exemple.fr;France
+CMD-100002;2025-04-03;Occitanie;Beauté;Magasin;2;19,04;0,1;34,27;31,0;5,0;client412@exemple.fr;France
+CMD-100003;2024-11-03;Grand Est;Maison;Magasin;3;39,59;0,1;106,89;13,0;2,0;client412@exemple.fr;France
+CMD-100004;2024-10-30;Auvergne-Rhône-Alpes;Beauté;Web;1;18,99;0,2;15,19;59,0;4,4;client241@exemple.fr;France
+CMD-100005;2025-08-24;Auvergne-Rhône-Alpes;Électronique;Magasin;3;18,53;0,0;55,59;46,0;3,7;client762@exemple.fr;France
+CMD-100006;2024-03-01;Occitanie;Mode;Web;2;40,02;0,2;64,03;41,0;3,2;client170@exemple.fr;France
+CMD-100007;2025-05-03;Île-de-France;Livres;Magasin;3;27,21;0,0;81,63;13,0;4,4;client65@exemple.fr;France
+CMD-100008;2024-05-21;Occitanie;Mode;Web;4;7,77;0,15;26,42;17,0;3,6;client211@exemple.fr;France
+CMD-100009;2024-03-06;Nouvelle-Aquitaine;Électronique;Magasin;6;10,82;0,0;64,92;41,0;3,5;client890@exemple.fr;France
+CMD-100010;2025-01-03;Île-de-France;Électronique;Magasin;7;13,42;0,1;84,55;67,0;5,0;client102@exemple.fr;France
+CMD-100011;2025-11-13;Auvergne-Rhône-Alpes;Mode;Magasin;4;16,15;0,0;64,6;32,0;4,7;client523@exemple.fr;France
+CMD-100012;2025-05-30;Hauts-de-France;Beauté;Web;2;40,05;0,15;68,08;52,0;4,8;client165@exemple.fr;France
+CMD-100013;2025-06-16;Occitanie;Mode;Magasin;1;34,93;0,1;31,44;35,0;4,4;client356@exemple.fr;France
+CMD-100014;2025-05-17;Occitanie;Électronique;Web;2;63,16;0,0;126,32;42,0;3,7;client497@exemple.fr;France
+CMD-100015;2025-07-04;Nouvelle-Aquitaine;Livres;Web;5;50,75;0,2;203,0;57,0;5,0;client18@exemple.fr;France
+CMD-100016;2024-12-25;Occitanie;Sport;Web;4;63,46;0,1;228,46;37,0;4,8;client217@exemple.fr;France
+CMD-100017;2024-03-30;Île-de-France;Électronique;Mobile;5;45,87;0,05;217,88;32,0;3,3;client528@exemple.fr;France
+CMD-100018;2025-08-10;Hauts-de-France;Sport;Web;1;34,7;0,0;34,7;;2,5;client14@exemple.fr;France
+CMD-100019;2024-11-11;Grand Est;Maison;Magasin;6;64,69;0,2;310,51;42,0;4,9;client445@exemple.fr;France
+CMD-100020;2024-12-16;Île-de-France;Beauté;Mobile;3;57,03;0,15;145,43;;4,2;client543@exemple.fr;France
+CMD-100021;2024-09-16;Île-de-France;Beauté;Web;5;38,99;0,1;175,46;32,0;2,8;client194@exemple.fr;France
+CMD-100022;2024-05-07;Nouvelle-Aquitaine;Électronique;Mobile;4;72,95;0,15;248,03;59,0;4,6;client146@exemple.fr;France
+CMD-100023;2025-10-10;Occitanie;Mode;Web;6;5,8;0,1;31,32;45,0;3,9;client441@exemple.fr;France
+CMD-100024;2025-07-01;Auvergne-Rhône-Alpes;Électronique;Web;5;24,45;0,0;122,25;47,0;4,3;client647@exemple.fr;France
+CMD-100025;2025-03-26;Occitanie;Sport;Web;4;24,19;0,0;96,76;43,0;4,2;client12@exemple.fr;France
+CMD-100026;2024-10-08;Nouvelle-Aquitaine;Électronique;Magasin;4;67,15;0,0;268,6;34,0;3,3;client304@exemple.fr;France
+CMD-100027;2025-07-29;Occitanie;Livres;Partenaire;3;90,02;0,0;270,06;41,0;4,4;client899@exemple.fr;France
+CMD-100028;2025-01-16;Île-de-France;Électronique;Magasin;7;10,86;0,15;64,62;35,0;3,8;client302@exemple.fr;France
+CMD-100029;2024-11-06;Île-de-France;Beauté;Magasin;6;80,46;0,15;410,35;53,0;3,9;client299@exemple.fr;France
+CMD-100030;2024-11-11;Auvergne-Rhône-Alpes;Maison;Web;5;13,2;0,0;66,0;38,0;3,3;client664@exemple.fr;France
+CMD-100031;2024-06-08;Grand Est;Maison;Mobile;2;13,48;0,1;24,26;22,0;5,0;client432@exemple.fr;France
+CMD-100032;2024-03-05;Occitanie;Beauté;Magasin;6;25,43;0,0;152,58;19,0;3,5;client352@exemple.fr;France
+CMD-100033;2025-01-23;Auvergne-Rhône-Alpes;Beauté;Web;6;23,98;0,0;143,88;19,0;5,0;client706@exemple.fr;France
+CMD-100034;2025-09-13;Grand Est;Électronique;Partenaire;3;10,07;0,15;25,68;49,0;5,0;client28@exemple.fr;France
+CMD-100035;2024-02-14;Auvergne-Rhône-Alpes;Électronique;Web;2;47,22;0,15;80,27;26,0;3,6;client641@exemple.fr;France
+CMD-100036;2025-08-23;Occitanie;Beauté;Web;5;48,21;0,2;192,84;45,0;1,8;client343@exemple.fr;France
+CMD-100037;2025-08-02;Île-de-France;Beauté;Web;4;62,67;0,0;250,68;43,0;4,7;client799@exemple.fr;France
+CMD-100038;2024-07-12;Nouvelle-Aquitaine;Sport;Web;3;22,12;0,2;53,09;40,0;4,1;client652@exemple.fr;France
+CMD-100039;2025-03-18;Nouvelle-Aquitaine;Électronique;Mobile;2;29,15;0,15;49,56;47,0;3,5;client847@exemple.fr;France
+CMD-100040;2024-04-25;Nouvelle-Aquitaine;Électronique;Magasin;5;29,33;0,0;146,65;43,0;3,3;client116@exemple.fr;France
+CMD-100041;2025-06-14;Auvergne-Rhône-Alpes;Maison;Partenaire;5;97,67;0,0;488,35;6,0;3,4;client171@exemple.fr;France
+CMD-100042;2025-05-05;Auvergne-Rhône-Alpes;Livres;Web;5;4,12;0,0;20,6;37,0;5,0;client812@exemple.fr;France
+CMD-100043;2024-09-05;Île-de-France;Électronique;Magasin;3;15,34;0,2;36,82;47,0;4,5;client351@exemple.fr;France
+CMD-100044;2024-02-17;Grand Est;Mode;Magasin;4;30,08;0,0;120,32;62,0;5,0;client734@exemple.fr;France
+CMD-100045;2025-11-10;Île-de-France;Livres;Magasin;2;14,01;0,0;28,02;63,0;4,2;client618@exemple.fr;France
+CMD-100046;2024-11-07;Occitanie;Électronique;Magasin;5;25,01;0,0;125,05;23,0;3,5;client450@exemple.fr;France
+CMD-100047;2025-09-17;Nouvelle-Aquitaine;Beauté;Magasin;4;27,43;0,0;109,72;36,0;3,4;client41@exemple.fr;France
+CMD-100048;2025-04-19;Île-de-France;Beauté;Magasin;4;18,91;0,15;64,29;21,0;4,8;client67@exemple.fr;France
+CMD-100049;2025-06-28;Auvergne-Rhône-Alpes;Maison;Mobile;3;31,35;0,1;84,65;61,0;4,8;client645@exemple.fr;France
+CMD-100050;2025-06-15;Île-de-France;Électronique;Web;3;46,51;0,0;139,53;54,0;4,7;client88@exemple.fr;France
+CMD-100051;2024-05-16;Occitanie;Maison;Magasin;6;25,4;0,0;152,4;;3,6;client5@exemple.fr;France
+CMD-100052;2024-09-11;Grand Est;Maison;Magasin;2;21,82;0,0;43,64;43,0;4,0;client198@exemple.fr;France
+CMD-100053;2024-11-22;Auvergne-Rhône-Alpes;Maison;Web;7;26,68;0,2;149,41;59,0;4,9;client822@exemple.fr;France
+CMD-100054;2024-12-14;Grand Est;Beauté;Web;3;29,81;0,05;84,96;57,0;3,6;client564@exemple.fr;France
+CMD-100055;2024-01-31;Île-de-France;Électronique;Partenaire;5;8,86;0,1;39,87;56,0;3,1;client646@exemple.fr;France
+CMD-100056;2025-01-17;Auvergne-Rhône-Alpes;Maison;Web;3;41,39;0,0;124,17;47,0;3,1;client587@exemple.fr;France
+CMD-100057;2024-04-18;Grand Est;Livres;Web;3;21,85;0,0;65,55;36,0;3,6;client509@exemple.fr;France
+CMD-100058;2025-06-04;Hauts-de-France;Électronique;Magasin;5;72,46;0,05;344,18;51,0;4,5;client231@exemple.fr;France
+CMD-100059;2025-04-23;Auvergne-Rhône-Alpes;Électronique;Web;5;45,32;0,0;226,6;;4,9;client386@exemple.fr;France
+CMD-100060;2025-10-07;Nouvelle-Aquitaine;Maison;Web;3;67,97;0,1;183,52;39,0;;client490@exemple.fr;France
+CMD-100061;2025-06-05;Hauts-de-France;Beauté;Web;6;14,77;0,2;70,9;36,0;3,9;client889@exemple.fr;France
+CMD-100062;2024-09-13;Nouvelle-Aquitaine;Beauté;Web;4;23,1;0,0;92,4;56,0;3,5;client809@exemple.fr;France
+CMD-100063;2025-11-08;Occitanie;Beauté;Web;3;12,56;0,1;33,91;63,0;4,8;client663@exemple.fr;France
+CMD-100064;2024-10-14;Île-de-France;Beauté;Mobile;3;18,29;0,2;43,9;31,0;3,9;client732@exemple.fr;France
+CMD-100065;2024-08-16;Île-de-France;Électronique;Web;6;71,99;0,2;345,55;38,0;4,0;client726@exemple.fr;France
+CMD-100066;2025-09-25;Occitanie;Sport;Web;6;84,88;0,0;509,28;;2,5;client601@exemple.fr;France
+CMD-100067;2024-09-16;Occitanie;Mode;Magasin;3;13,41;0,0;40,23;47,0;4,2;client743@exemple.fr;France
+CMD-100068;2024-02-23;Île-de-France;Électronique;Web;7;21,74;0,2;121,74;;4,3;client66@exemple.fr;France
+CMD-100069;2024-11-24;Île-de-France;Beauté;Web;6;28,41;0,2;136,37;65,0;3,8;client20@exemple.fr;France
+CMD-100070;2025-07-10;Auvergne-Rhône-Alpes;Mode;Web;5;45,15;0,0;225,75;46,0;3,6;client400@exemple.fr;France
+CMD-100071;2024-05-12;Auvergne-Rhône-Alpes;Beauté;Web;3;8,74;0,05;24,91;48,0;5,0;client50@exemple.fr;France
+CMD-100072;2024-11-20;Auvergne-Rhône-Alpes;Maison;Web;3;9,76;0,1;26,35;64,0;3,2;client306@exemple.fr;France
+CMD-100073;2024-03-31;Auvergne-Rhône-Alpes;Livres;Web;2;42,21;0,1;75,98;35,0;3,3;client179@exemple.fr;France
+CMD-100074;2025-04-25;Île-de-France;Électronique;Mobile;4;7,66;0,15;26,04;40,0;5,0;client861@exemple.fr;France
+CMD-100075;2024-11-28;HAUTS-DE-FRANCE ;Électronique;Partenaire;3;21,92;0,0;65,76;25,0;3,9;client590@exemple.fr;France
+CMD-100076;2024-08-19;Occitanie;Mode;Mobile;2;33,56;0,2;53,7;;5,0;client38@exemple.fr;France
+CMD-100077;2024-06-07;Île-de-France;Électronique;Web;4;40,08;0,0;160,32;22,0;4,2;client561@exemple.fr;France
+CMD-100078;2025-01-30;Auvergne-Rhône-Alpes;Maison;Mobile;6;27,13;0,0;162,78;51,0;3,8;client659@exemple.fr;France
+CMD-100079;2025-04-13;Auvergne-Rhône-Alpes;Livres;Magasin;5;23,2;0,2;92,8;;4,1;client293@exemple.fr;France
+CMD-100080;2025-10-20;Occitanie;Sport;Web;7;54,12;0,0;378,84;37,0;4,5;client794@exemple.fr;France
+CMD-100081;2024-11-02;Occitanie;Sport;Mobile;5;36,59;0,2;146,36;40,0;5,0;client875@exemple.fr;France
+CMD-100082;2024-04-22;Occitanie;Maison;Mobile;10;19,05;0,0;190,5;51,0;4,8;client882@exemple.fr;France
+CMD-100083;2025-08-05;Nouvelle-Aquitaine;Livres;Web;3;30,77;0,0;92,31;26,0;2,7;client84@exemple.fr;France
+CMD-100084;2025-03-16;Île-de-France;Beauté;Partenaire;4;39,18;0,0;156,72;;5,0;client404@exemple.fr;France
+CMD-100085;2025-05-05;Auvergne-Rhône-Alpes;Livres;Web;3;99,76;0,2;239,42;50,0;4,1;client699@exemple.fr;France
+CMD-100086;2024-03-09;Île-de-France;Sport;Magasin;4;51,96;0,0;207,84;18,0;3,1;client399@exemple.fr;France
+CMD-100087;2024-08-06;Auvergne-Rhône-Alpes;Sport;Web;3;70,12;0,0;210,36;50,0;3,6;client433@exemple.fr;France
+CMD-100088;2025-06-21;Auvergne-Rhône-Alpes;Électronique;Web;3;19,54;0,05;55,69;19,0;4,7;client296@exemple.fr;France
+CMD-100089;2025-08-05;Nouvelle-Aquitaine;Électronique;Partenaire;5;20,76;0,0;103,8;39,0;4,3;client377@exemple.fr;France
+CMD-100090;2024-10-31;Île-de-France;Maison;Magasin;3;25,41;0,15;64,8;26,0;4,0;client625@exemple.fr;France
+CMD-100091;2025-07-17;Occitanie;Sport;Web;5;27,1;0,0;135,5;60,0;4,6;client23@exemple.fr;France
+CMD-100092;2025-08-12;Auvergne-Rhône-Alpes;Beauté;Mobile;8;14,8;0,05;112,48;150,0;4,1;client719@exemple.fr;France
+CMD-100093;2024-09-28;Auvergne-Rhône-Alpes;Beauté;Mobile;4;72,69;0,0;290,76;20,0;3,3;client655@exemple.fr;France
+CMD-100094;2025-09-20;Nouvelle-Aquitaine;Électronique;Mobile;3;55,61;0,0;166,83;43,0;3,2;client125@exemple.fr;France
+CMD-100095;2024-07-20;Île-de-France;Maison;Mobile;7;24,19;0,0;169,33;36,0;4,2;client694@exemple.fr;France
+CMD-100096;2024-06-16;Auvergne-Rhône-Alpes;Électronique;Mobile;5;46,96;0,05;223,06;;3,9;client469@exemple.fr;France
+CMD-100097;2025-04-22;Auvergne-Rhône-Alpes;Électronique;Magasin;3;35,02;0,0;105,06;48,0;2,6;client287@exemple.fr;France
+CMD-100098;2025-03-21;Nouvelle-Aquitaine;Sport;Web;2;49,59;0,0;99,18;15,0;4,6;client410@exemple.fr;France
+CMD-100099;2024-04-07;Île-de-France;Beauté;Mobile;2;11,69;0,0;23,38;28,0;3,4;client465@exemple.fr;France
+CMD-100100;2025-08-05;Grand Est;Maison;Web;3;27,06;0,15;69,0;34,0;5,0;client190@exemple.fr;France
+CMD-100101;2024-05-19;Grand Est;Livres;Web;4;28,77;0,15;97,82;51,0;3,0;client546@exemple.fr;France
+CMD-100102;2025-07-17;Hauts-de-France;Sport;Web;5;46,37;0,1;208,66;58,0;3,9;client566@exemple.fr;France
+CMD-100103;2024-01-06;Île-de-France;Mode;Web;5;19,3;0,15;82,02;55,0;3,6;client331@exemple.fr;France
+CMD-100104;2025-07-11;Nouvelle-Aquitaine;Beauté;Magasin;4;5,21;0,0;20,84;;2,9;client415@exemple.fr;France
+CMD-100105;2025-07-04;Île-de-France;Livres;Mobile;3;14,05;0,1;37,94;9,0;3,7;client554@exemple.fr;France
+CMD-100106;2025-06-30;Hauts-de-France;Livres;Magasin;2;28,71;0,15;48,81;46,0;5,0;client453@exemple.fr;France
+CMD-100107;2025-04-10;Occitanie;Sport;Magasin;5;31,33;0,0;156,65;60,0;3,9;client391@exemple.fr;France
+CMD-100108;2024-11-26;Île-de-France;Électronique;Web;7;97,38;0,05;647,58;57,0;3,2;client860@exemple.fr;France
+CMD-100109;2025-05-08;Auvergne-Rhône-Alpes;Beauté;Magasin;3;45,06;0,15;114,9;47,0;2,6;client790@exemple.fr;France
+CMD-100110;2024-07-12;Hauts-de-France;Beauté;Web;6;31,72;0,1;171,29;26,0;2,6;client342@exemple.fr;France
+CMD-100111;2025-06-30;Hauts-de-France;Beauté;Web;1;29,29;0,0;29,29;34,0;3,3;client646@exemple.fr;France
+CMD-100112;2025-01-23;Occitanie;Sport;Magasin;4;64,91;0,1;233,68;66,0;3,5;client729@exemple.fr;France
+CMD-100113;2024-11-17;Auvergne-Rhône-Alpes;Maison;Magasin;5;19,82;0,15;84,24;23,0;4,0;client100@exemple.fr;France
+CMD-100114;2024-12-19;Nouvelle-Aquitaine;Maison;Web;5;27,16;0,0;135,8;26,0;1,8;client533@exemple.fr;France
+CMD-100115;2025-02-02;Hauts-de-France;Sport;Web;1;13,98;0,05;13,28;53,0;3,9;client719@exemple.fr;France
+CMD-100116;2024-01-27;NOUVELLE-AQUITAINE ;Sport;Web;4;80,9;0,05;307,42;35,0;4,9;client52@exemple.fr;France
+CMD-100117;2024-04-07;Auvergne-Rhône-Alpes;Maison;Magasin;5;39,44;0,0;197,2;26,0;5,0;client304@exemple.fr;France
+CMD-100118;2024-06-20;Occitanie;Beauté;Web;3;18,26;0,0;54,78;;2,1;client718@exemple.fr;France
+CMD-100119;2024-03-21;Hauts-de-France;Mode;Web;3;27,66;0,0;82,98;47,0;3,1;client842@exemple.fr;France
+CMD-100120;2024-11-03;Île-de-France;Maison;Mobile;3;42,81;0,15;109,17;36,0;3,5;client893@exemple.fr;France
+CMD-100121;2025-04-12;Auvergne-Rhône-Alpes;Mode;Magasin;3;25,14;0,15;64,11;26,0;4,4;client543@exemple.fr;France
+CMD-100122;2025-04-03;Île-de-France;Livres;Web;2;20,61;0,0;41,22;68,0;2,7;client39@exemple.fr;France
+CMD-100123;2024-11-25;Auvergne-Rhône-Alpes;Mode;Magasin;4;18,95;0,2;60,64;;5,0;client25@exemple.fr;France
+CMD-100124;2025-08-21;Nouvelle-Aquitaine;Beauté;Web;4;37,99;0,2;121,57;;4,4;client730@exemple.fr;France
+CMD-100125;2025-01-30;Île-de-France;Beauté;Web;3;23,32;0,1;62,96;53,0;4,0;client661@exemple.fr;France
+CMD-100126;2024-02-25;Occitanie;Sport;Magasin;6;21,81;0,1;117,77;34,0;5,0;client175@exemple.fr;France
+CMD-100127;2025-06-19;Île-de-France;Sport;Web;6;11,76;0,2;56,45;34,0;4,4;client118@exemple.fr;France
+CMD-100128;2025-02-06;Hauts-de-France;Maison;Web;6;31,64;0,1;170,86;60,0;4,5;client132@exemple.fr;France
+CMD-100129;2025-03-20;Hauts-de-France;Livres;Mobile;3;26,39;0,2;63,34;60,0;3,7;client789@exemple.fr;France
+CMD-100130;2025-01-30;Occitanie;Beauté;Magasin;2;23,92;0,2;38,27;17,0;;client688@exemple.fr;France
+CMD-100131;2025-01-22;Nouvelle-Aquitaine;Mode;Mobile;5;34,44;0,0;172,2;48,0;;client853@exemple.fr;France
+CMD-100132;2024-03-04;Île-de-France;Maison;Mobile;6;50,58;0,1;23084,52;;5,0;client103@exemple.fr;France
+CMD-100133;2025-01-26;Hauts-de-France;Mode;Web;5;48,96;0,15;208,08;28,0;4,8;client626@exemple.fr;France
+CMD-100134;2025-07-10;Nouvelle-Aquitaine;Livres;Magasin;3;44,12;0,15;112,51;44,0;4,5;client831@exemple.fr;France
+CMD-100135;2024-07-31;Île-de-France;Électronique;Web;3;25,32;0,0;75,96;23,0;2,9;client480@exemple.fr;France
+CMD-100136;2025-02-25;Grand Est;Mode;Magasin;4;20,15;0,2;64,48;35,0;5,0;client696@exemple.fr;France
+CMD-100137;2024-01-22;Île-de-France;Mode;Web;5;14,43;0,05;68,54;31,0;2,7;client542@exemple.fr;France
+CMD-100138;2024-08-31;Occitanie;Mode;Web;5;19,78;0,0;98,9;35,0;2,4;client7@exemple.fr;France
+CMD-100139;2024-11-01;Île-de-France;Mode;Web;1;30,38;0,0;30,38;40,0;3,3;client386@exemple.fr;France
+CMD-100140;2025-11-18;Nouvelle-Aquitaine;Beauté;Mobile;3;17,28;0,0;51,84;28,0;5,0;client235@exemple.fr;France
+CMD-100141;2024-05-30;Île-de-France;Électronique;Web;5;32,05;0,2;128,2;61,0;5,0;client76@exemple.fr;France
+CMD-100142;2024-07-12;Île-de-France;Mode;Magasin;5;15,24;0,15;64,77;47,0;3,8;client536@exemple.fr;France
+CMD-100143;2024-10-12;Auvergne-Rhône-Alpes;Livres;Mobile;2;9,37;0,15;15,93;64,0;3,6;client836@exemple.fr;France
+CMD-100144;2025-11-25;Grand Est;Livres;Magasin;7;53,17;0,2;297,75;39,0;2,9;client49@exemple.fr;France
+CMD-100145;2025-08-20;Île-de-France;Sport;Web;4;21,5;0,0;86,0;34,0;3,9;client296@exemple.fr;France
+CMD-100146;2024-01-25;Occitanie;Beauté;Web;7;16,68;0,1;105,08;64,0;4,2;client603@exemple.fr;France
+CMD-100147;2024-06-12;Occitanie;Maison;Mobile;2;13,93;0,0;27,86;33,0;;client282@exemple.fr;France
+CMD-100148;2025-07-29;Hauts-de-France;Sport;Magasin;6;40,29;0,15;205,48;39,0;5,0;client105@exemple.fr;France
+CMD-100149;2024-02-10;ÎLE-DE-FRANCE ;Livres;Web;4;78,45;0,0;313,8;50,0;3,6;client173@exemple.fr;France
+CMD-100150;2025-08-21;Occitanie;Sport;Mobile;4;22,6;0,15;76,84;25,0;4,8;client23@exemple.fr;France
+CMD-100151;2024-07-15;Grand Est;Sport;Web;4;25,77;0,15;87,62;50,0;3,6;client893@exemple.fr;France
+CMD-100152;2025-10-04;Auvergne-Rhône-Alpes;Mode;Web;3;63,44;0,15;161,77;49,0;4,7;client442@exemple.fr;France
+CMD-100153;2024-07-24;Auvergne-Rhône-Alpes;Mode;Web;5;8,44;0,2;33,76;;3,9;client848@exemple.fr;France
+CMD-100154;2024-10-31;Hauts-de-France;Beauté;Web;6;118,72;0,15;605,47;53,0;4,7;client617@exemple.fr;France
+CMD-100155;2025-04-08;Auvergne-Rhône-Alpes;Mode;Web;4;165,81;0,0;663,24;58,0;4,1;email-invalide;France
+CMD-100156;2024-03-29;Auvergne-Rhône-Alpes;Maison;Magasin;4;4,51;0,05;17,14;40,0;4,0;client848@exemple.fr;France
+CMD-100157;2025-01-24;Auvergne-Rhône-Alpes;Électronique;Web;4;27,99;0,05;106,36;30,0;4,7;client234@exemple.fr;France
+CMD-100158;2024-12-19;Hauts-de-France;Beauté;Magasin;5;18,11;0,0;90,55;68,0;2,4;client163@exemple.fr;France
+CMD-100159;2025-07-02;Grand Est;Sport;Mobile;3;24,89;0,1;67,2;21,0;3,1;client725@exemple.fr;France
+CMD-100160;2025-11-28;Occitanie;Maison;Mobile;4;22,36;0,05;84,97;22,0;3,7;client498@exemple.fr;France
+CMD-100161;2025-04-10;Occitanie;Maison;Web;5;52,89;0,0;264,45;48,0;2,5;client380@exemple.fr;France
+CMD-100162;2024-10-13;Auvergne-Rhône-Alpes;Électronique;Mobile;6;27,69;0,0;166,14;62,0;;client529@exemple.fr;France
+CMD-100163;2024-10-11;Île-de-France;Maison;Web;7;15,84;0,05;105,34;43,0;3,6;client871@exemple.fr;France
+CMD-100164;2024-10-19;Île-de-France;Livres;Magasin;3;26,56;0,1;71,71;54,0;5,0;client252@exemple.fr;France
+CMD-100165;2025-07-23;Île-de-France;Mode;Web;3;42,96;0,0;128,88;15,0;3,9;client811@exemple.fr;France
+CMD-100166;2024-08-12;Île-de-France;Mode;Magasin;3;13,08;0,1;35,32;35,0;5,0;client819@exemple.fr;France
+CMD-100167;2024-04-26;Nouvelle-Aquitaine;Électronique;Web;2;9,47;0,0;18,94;17,0;;client683@exemple.fr;France
+CMD-100168;2024-08-22;Île-de-France;Livres;Magasin;6;120,89;0,0;725,34;51,0;3,3;client142@exemple.fr;France
+CMD-100169;2024-01-16;Île-de-France;Beauté;Web;1;19,11;0,0;19,11;21,0;3,9;client81@exemple.fr;France
+CMD-100170;2024-03-15;Auvergne-Rhône-Alpes;Beauté;Web;2;27,22;0,0;54,44;24,0;4,5;client109@exemple.fr;France
+CMD-100171;2024-03-04;Île-de-France;Sport;Magasin;5;22,68;0,2;90,72;48,0;5,0;client632@exemple.fr;France
+CMD-100172;2025-06-24;Île-de-France;Mode;Web;6;43,98;0,0;263,88;55,0;3,7;client360@exemple.fr;France
+CMD-100173;2025-05-20;Île-de-France;Maison;Magasin;2;103,64;0,0;207,28;39,0;2,3;client888@exemple.fr;France
+CMD-100174;2025-05-02;Île-de-France;Beauté;Magasin;6;44,97;0,15;229,35;48,0;2,7;client6@exemple.fr;France
+CMD-100175;2024-11-19;Occitanie;Beauté;Magasin;5;10,35;0,0;51,75;48,0;3,5;client336@exemple.fr;France
+CMD-100176;2025-05-16;Nouvelle-Aquitaine;Maison;Magasin;4;11,37;0,2;36,38;38,0;2,3;client238@exemple.fr;France
+CMD-100177;2024-04-22;Hauts-de-France;Sport;Mobile;3;22,66;0,15;57,78;27,0;5,0;client793@exemple.fr;France
+CMD-100178;2025-09-22;Nouvelle-Aquitaine;Maison;Mobile;6;24,83;0,2;119,18;48,0;4,9;client109@exemple.fr;France
+CMD-100179;2024-12-16;Occitanie;Mode;Web;2;8,98;0,2;14,37;49,0;3,8;client367@exemple.fr;France
+CMD-100180;2025-10-18;Grand Est;Maison;Magasin;3;53,17;0,0;159,51;53,0;2,8;client780@exemple.fr;France
+CMD-100181;2024-04-16;Occitanie;Livres;Magasin;5;14,01;0,05;66,55;45,0;4,9;client874@exemple.fr;France
+CMD-100182;2024-12-14;Occitanie;Beauté;Web;8;85,23;0,15;579,56;26,0;3,2;client824@exemple.fr;France
+CMD-100183;2025-05-02;Auvergne-Rhône-Alpes;Beauté;Web;7;107,17;0,0;750,19;50,0;2,9;client588@exemple.fr;France
+CMD-100184;2024-12-12;Auvergne-Rhône-Alpes;Maison;Web;5;25,18;0,05;119,6;41,0;3,3;client147@exemple.fr;France
+CMD-100185;2024-11-08;Auvergne-Rhône-Alpes;Électronique;Magasin;5;40,74;0,1;183,33;35,0;4,2;client87@exemple.fr;France
+CMD-100186;2024-04-26;Île-de-France;Livres;Web;3;12,65;0,15;32,26;37,0;4,8;client370@exemple.fr;France
+CMD-100187;2024-09-23;Nouvelle-Aquitaine;Électronique;Magasin;3;46,37;0,0;139,11;32,0;4,9;client431@exemple.fr;France
+CMD-100188;2024-06-16;Île-de-France;Sport;Magasin;5;21,14;0,2;84,56;53,0;5,0;client463@exemple.fr;France
+CMD-100189;2024-07-30;Nouvelle-Aquitaine;Beauté;Magasin;3;14,0;0,1;37,8;23,0;4,1;client45@exemple.fr;France
+CMD-100190;2025-04-23;Hauts-de-France;Sport;Web;2;24,47;0,0;48,94;28,0;4,7;client608@exemple.fr;France
+CMD-100191;2025-03-17;Auvergne-Rhône-Alpes;Électronique;Mobile;3;21,63;0,0;64,89;37,0;3,2;client356@exemple.fr;France
+CMD-100192;2025-03-01;Île-de-France;Beauté;Magasin;7;23,86;0,2;133,62;62,0;2,8;client98@exemple.fr;France
+CMD-100193;2024-09-10;Auvergne-Rhône-Alpes;Livres;Web;3;58,25;0,0;174,75;55,0;3,2;client823@exemple.fr;France
+CMD-100194;2025-11-02;Auvergne-Rhône-Alpes;Maison;Web;4;17,29;0,0;69,16;20,0;3,1;client321@exemple.fr;France
+CMD-100195;2024-03-02;Grand Est;Mode;Web;2;100,94;0,0;201,88;59,0;3,2;client209@exemple.fr;France
+CMD-100196;2024-08-27;Nouvelle-Aquitaine;Mode;Mobile;3;11,85;0,2;28,44;59,0;3,5;client443@exemple.fr;France
+CMD-100197;2024-03-23;Nouvelle-Aquitaine;Mode;Web;6;92,83;0,1;501,28;26,0;3,7;client855@exemple.fr;France
+CMD-100198;2024-08-25;Occitanie;Beauté;Web;7;14,71;0,0;102,97;8,0;4,4;client742@exemple.fr;France
+CMD-100199;2025-11-04;Nouvelle-Aquitaine;Livres;Web;1;29,94;0,0;29,94;40,0;5,0;client90@exemple.fr;France
+CMD-100200;2024-09-13;Nouvelle-Aquitaine;Maison;Web;5;21,26;0,2;85,04;;2,8;client618@exemple.fr;France
+CMD-100201;2025-09-28;Île-de-France;Beauté;Web;3;23,56;0,0;70,68;62,0;2,6;client598@exemple.fr;France
+CMD-100202;2024-12-12;Île-de-France;Beauté;Mobile;8;52,51;0,1;378,07;30,0;3,4;client797@exemple.fr;France
+CMD-100203;2025-05-04;Île-de-France;Électronique;Magasin;5;85,62;0,05;406,7;64,0;4,6;client869@exemple.fr;France
+CMD-100204;2024-11-16;Occitanie;Maison;Mobile;2;68,95;0,15;117,22;12,0;4,1;client671@exemple.fr;France
+CMD-100205;2024-07-05;Hauts-de-France;Mode;Web;3;22,57;0,15;57,55;36,0;3,6;client589@exemple.fr;France
+CMD-100206;2025-06-18;Occitanie;Beauté;Magasin;4;34,09;0,15;115,91;36,0;4,9;client318@exemple.fr;France
+CMD-100207;2025-11-09;Occitanie;Livres;Mobile;4;17,33;0,0;69,32;56,0;4,7;client809@exemple.fr;France
+CMD-100208;2024-07-03;Grand Est;Mode;Magasin;4;14,97;0,05;56,89;58,0;3,9;client848@exemple.fr;France
+CMD-100209;2025-06-29;Île-de-France;Maison;Mobile;4;13,43;0,1;48,35;53,0;3,4;client891@exemple.fr;France
+CMD-100210;2024-07-01;Île-de-France;Électronique;Web;5;22,06;0,0;110,3;23,0;4,0;client859@exemple.fr;France
+CMD-100211;2025-05-16;Grand Est;Beauté;Magasin;2;35,68;0,1;64,22;52,0;3,9;client578@exemple.fr;France
+CMD-100212;2025-07-06;Grand Est;Mode;Magasin;3;7,86;0,1;21,22;48,0;3,9;client860@exemple.fr;France
+CMD-100213;2024-11-10;Nouvelle-Aquitaine;Sport;Web;4;29,01;0,0;116,04;19,0;3,3;client704@exemple.fr;France
+CMD-100214;2025-05-30;Île-de-France;Beauté;Mobile;4;86,59;0,0;346,36;14,0;4,6;client216@exemple.fr;France
+CMD-100215;2024-07-09;Grand Est;Électronique;Web;3;65,72;0,2;157,73;54,0;4,6;client29@exemple.fr;France
+CMD-100216;2024-02-25;Nouvelle-Aquitaine;Maison;Web;8;19,89;0,15;135,25;39,0;5,0;client882@exemple.fr;France
+CMD-100217;2024-03-08;Nouvelle-Aquitaine;Beauté;Mobile;4;11,27;0,2;36,06;;5,0;client385@exemple.fr;France
+CMD-100218;2024-11-08;Île-de-France;Maison;Magasin;2;41,34;0,0;82,68;38,0;4,2;client786@exemple.fr;France
+CMD-100219;2025-09-23;Occitanie;Beauté;Mobile;6;5,92;0,0;35,52;46,0;3,3;client260@exemple.fr;France
+CMD-100220;2024-03-30;Hauts-de-France;Beauté;Mobile;3;65,18;0,0;195,54;40,0;4,7;client325@exemple.fr;France
+CMD-100221;2024-11-15;Hauts-de-France;Électronique;Web;5;25,8;0,0;129,0;21,0;4,2;client741@exemple.fr;France
+CMD-100222;2025-05-07;Occitanie;Sport;Magasin;1;107,98;0,0;107,98;;5,0;client473@exemple.fr;France
+CMD-100223;2024-05-21;Occitanie;Livres;Partenaire;4;8,95;0,0;35,8;54,0;4,1;client610@exemple.fr;France
+CMD-100224;2025-05-20;Nouvelle-Aquitaine;Sport;Web;5;56,98;0,2;23084,52;37,0;5,0;client288@exemple.fr;France
+CMD-100225;2024-08-02;Occitanie;Maison;Magasin;5;27,93;0,0;139,65;37,0;4,1;client553@exemple.fr;France
+CMD-100226;2025-07-20;Auvergne-Rhône-Alpes;Électronique;Mobile;10;23,77;0,05;225,81;46,0;3,9;client438@exemple.fr;France
+CMD-100227;2025-02-09;Île-de-France;Électronique;Web;2;11,49;0,05;21,83;26,0;3,7;client838@exemple.fr;France
+CMD-100228;2025-01-17;Île-de-France;Maison;Mobile;5;45,47;0,0;227,35;45,0;4,1;client443@exemple.fr;France
+CMD-100229;2024-05-03;Nouvelle-Aquitaine;Maison;Magasin;6;48,1;0,2;230,88;24,0;4,9;client80@exemple.fr;France
+CMD-100230;2024-11-20;Île-de-France;Maison;Mobile;10;104,54;0,0;1045,4;;4,8;client663@exemple.fr;France
+CMD-100231;2025-08-22;Île-de-France;Beauté;Magasin;5;60,68;0,2;242,72;;4,7;client858@exemple.fr;France
+CMD-100232;2024-01-14;Grand Est;Mode;Magasin;6;19,77;0,15;100,83;26,0;3,8;client794@exemple.fr;France
+CMD-100233;2025-06-14;Nouvelle-Aquitaine;Électronique;Mobile;3;14,84;0,0;44,52;;3,5;client91@exemple.fr;France
+CMD-100234;2024-12-10;Île-de-France;Électronique;Web;4;11,5;0,15;39,1;42,0;3,1;client898@exemple.fr;France
+CMD-100235;2025-05-18;Auvergne-Rhône-Alpes;Électronique;Magasin;2;84,04;0,05;159,68;44,0;5,0;client312@exemple.fr;France
+CMD-100236;2025-04-09;Nouvelle-Aquitaine;Maison;Mobile;2;17,38;0,2;23084,52;15,0;3,9;client750@exemple.fr;France
+CMD-100237;2024-10-29;Auvergne-Rhône-Alpes;Livres;Partenaire;3;84,45;0,0;253,35;33,0;4,7;client567@exemple.fr;France
+CMD-100238;2024-08-04;Auvergne-Rhône-Alpes;Électronique;Partenaire;6;43,27;0,0;259,62;47,0;4,0;client875@exemple.fr;France
+CMD-100239;2025-03-15;Auvergne-Rhône-Alpes;Sport;Magasin;4;37,75;0,05;143,45;44,0;4,2;client307@exemple.fr;France
+CMD-100240;2024-04-08;Île-de-France;Sport;Magasin;1;24,17;0,2;19,34;13,0;4,3;client547@exemple.fr;France
+CMD-100241;2025-02-12;Nouvelle-Aquitaine;Électronique;Magasin;7;47,58;0,0;333,06;44,0;3,1;client614@exemple.fr;France
+CMD-100242;2024-03-07;Île-de-France;Électronique;Magasin;5;29,64;0,15;125,97;46,0;3,4;client139@exemple.fr;France
+CMD-100243;2025-03-30;Occitanie;Maison;Magasin;6;23,14;0,2;111,07;58,0;5,0;client698@exemple.fr;France
+CMD-100244;2025-03-16;Île-de-France;Électronique;Web;2;48,77;0,05;92,66;32,0;4,1;client129@exemple.fr;France
+CMD-100245;2024-02-29;ÎLE-DE-FRANCE ;Livres;Web;2;27,09;0,2;43,34;12,0;5,0;client745@exemple.fr;France
+CMD-100246;2025-06-14;Île-de-France;Beauté;Magasin;3;17,14;0,15;43,71;28,0;5,0;client114@exemple.fr;France
+CMD-100247;2024-10-18;Hauts-de-France;Mode;Web;4;45,6;0,0;182,4;27,0;3,4;client162@exemple.fr;France
+CMD-100248;2025-07-04;Île-de-France;Livres;Web;7;28,65;0,15;170,47;51,0;4,6;client445@exemple.fr;France
+CMD-100249;2024-01-30;Île-de-France;Livres;Web;4;42,19;0,1;151,88;6,0;4,1;client164@exemple.fr;France
+CMD-100250;2024-05-05;Île-de-France;Beauté;Mobile;2;21,81;0,0;43,62;35,0;2,8;client69@exemple.fr;France
+CMD-100251;2024-12-11;Nouvelle-Aquitaine;Électronique;Partenaire;5;12,85;0,05;61,04;60,0;3,8;client48@exemple.fr;France
+CMD-100252;2024-05-11;Auvergne-Rhône-Alpes;Beauté;Magasin;4;100,94;0,1;363,38;41,0;4,6;client258@exemple.fr;France
+CMD-100253;2024-08-18;Grand Est;Sport;Mobile;4;88,47;0,15;300,8;53,0;3,8;client442@exemple.fr;France
+CMD-100254;2025-04-07;Nouvelle-Aquitaine;Mode;Mobile;5;55,63;0,15;236,43;20,0;4,0;client40@exemple.fr;France
+CMD-100255;2024-04-11;Occitanie;Livres;Web;4;22,84;0,05;86,79;20,0;3,8;client124@exemple.fr;France
+CMD-100256;2025-04-19;Nouvelle-Aquitaine;Sport;Web;3;24,28;0,0;72,84;60,0;5,0;client550@exemple.fr;France
+CMD-100257;2024-03-13;Île-de-France;Maison;Web;4;78,86;0,0;315,44;42,0;2,1;client287@exemple.fr;France
+CMD-100258;2024-05-02;Grand Est;Électronique;Web;7;23,39;0,0;163,73;42,0;4,3;client682@exemple.fr;France
+CMD-100259;2025-02-15;Grand Est;Maison;Magasin;5;19,24;0,1;86,58;26,0;3,9;client756@exemple.fr;France
+CMD-100260;2025-07-09;Île-de-France;Électronique;Web;7;111,11;0,2;622,22;42,0;3,8;client28@exemple.fr;France
+CMD-100261;2024-04-29;Occitanie;Sport;Mobile;2;28,98;0,0;57,96;26,0;3,5;client853@exemple.fr;France
+CMD-100262;2024-07-28;Île-de-France;Livres;Magasin;2;103,33;0,1;185,99;56,0;4,7;client615@exemple.fr;France
+CMD-100263;2025-10-09;Occitanie;Sport;Web;4;11,26;0,1;40,54;76,0;4,8;client740@exemple.fr;France
+CMD-100264;2025-11-23;Nouvelle-Aquitaine;Mode;Partenaire;4;43,07;0,0;172,28;47,0;4,0;client430@exemple.fr;France
+CMD-100265;2025-02-10;Grand Est;Maison;Partenaire;5;127,71;0,0;638,55;33,0;4,8;client1@exemple.fr;France
+CMD-100266;2024-11-08;Auvergne-Rhône-Alpes;Mode;Mobile;7;30,59;0,0;214,13;8,0;4,9;client796@exemple.fr;France
+CMD-100267;2024-08-30;Nouvelle-Aquitaine;Beauté;Mobile;3;24,91;0,1;67,26;19,0;4,8;client511@exemple.fr;France
+CMD-100268;2025-03-04;Nouvelle-Aquitaine;Maison;Partenaire;8;13,23;0,0;105,84;;3,3;client34@exemple.fr;France
+CMD-100269;2025-02-17;Île-de-France;Sport;Magasin;8;63,92;0,15;434,66;28,0;4,7;client150@exemple.fr;France
+CMD-100270;2024-07-25;Occitanie;Beauté;Mobile;3;17,48;0,0;52,44;36,0;4,2;client186@exemple.fr;France
+CMD-100271;2024-01-16;Nouvelle-Aquitaine;Mode;Web;6;28,04;0,0;168,24;50,0;3,1;client338@exemple.fr;France
+CMD-100272;2024-04-16;Nouvelle-Aquitaine;Sport;Magasin;2;12,63;0,0;25,26;60,0;2,4;client398@exemple.fr;France
+CMD-100273;2025-11-01;Grand Est;Électronique;Magasin;4;89,11;0,0;356,44;38,0;2,0;client385@exemple.fr;France
+CMD-100274;2024-10-19;Île-de-France;Beauté;Web;3;67,25;0,0;201,75;;3,9;client781@exemple.fr;France
+CMD-100275;2024-12-03;Île-de-France;Mode;Web;3;29,31;0,15;74,74;42,0;4,5;client848@exemple.fr;France
+CMD-100276;2024-11-22;Île-de-France;Électronique;Web;2;13,36;0,05;25,38;33,0;2,9;client611@exemple.fr;France
+CMD-100277;2025-07-01;Île-de-France;Mode;Web;2;87,81;0,0;175,62;34,0;4,7;client570@exemple.fr;France
+CMD-100278;2024-02-15;Auvergne-Rhône-Alpes;Beauté;Web;1;23,19;0,0;23,19;46,0;3,9;client777@exemple.fr;France
+CMD-100279;2024-02-27;Hauts-de-France;Beauté;Web;4;13,82;0,05;52,52;43,0;5,0;client241@exemple.fr;France
+CMD-100280;2024-07-12;Auvergne-Rhône-Alpes;Maison;Mobile;2;8,73;0,0;17,46;69,0;4,1;client502@exemple.fr;France
+CMD-100281;2024-12-06;Nouvelle-Aquitaine;Sport;Magasin;3;19,06;0,1;51,46;47,0;3,1;client578@exemple.fr;France
+CMD-100282;2025-04-14;Auvergne-Rhône-Alpes;Beauté;Magasin;4;10,82;0,2;34,62;56,0;4,8;client257@exemple.fr;France
+CMD-100283;2024-12-09;Auvergne-Rhône-Alpes;Livres;Web;6;19,38;0,0;116,28;27,0;4,4;client856@exemple.fr;France
+CMD-100284;2024-11-04;Hauts-de-France;Mode;Mobile;4;50,46;0,05;191,75;48,0;3,5;client212@exemple.fr;France
+CMD-100285;2025-10-18;Nouvelle-Aquitaine;Maison;Web;1;23,04;0,15;19,58;32,0;3,0;client54@exemple.fr;France
+CMD-100286;2024-04-22;Auvergne-Rhône-Alpes;Livres;Web;3;38,44;0,0;115,32;46,0;3,9;client291@exemple.fr;France
+CMD-100287;2025-02-04;Grand Est;Mode;Magasin;7;18,06;0,05;120,1;50,0;3,0;email-invalide;France
+CMD-100288;2025-01-14;Auvergne-Rhône-Alpes;Mode;Mobile;4;31,36;0,0;125,44;42,0;4,8;client337@exemple.fr;France
+CMD-100289;2024-11-27;Île-de-France;Beauté;Partenaire;3;114,97;0,1;310,42;72,0;3,7;client195@exemple.fr;France
+CMD-100290;2025-07-19;Auvergne-Rhône-Alpes;Sport;Mobile;4;23,48;0,15;79,83;60,0;5,0;client785@exemple.fr;France
+CMD-100291;2024-07-05;Nouvelle-Aquitaine;Mode;Magasin;2;39,22;0,0;78,44;56,0;1,9;client138@exemple.fr;France
+CMD-100292;2025-10-29;Auvergne-Rhône-Alpes;Électronique;Magasin;3;10,02;0,0;30,06;51,0;3,9;client143@exemple.fr;France
+CMD-100293;2024-08-20;Hauts-de-France;Livres;Magasin;6;86,84;0,0;521,04;64,0;5,0;client809@exemple.fr;France
+CMD-100294;2025-01-16;Occitanie;Mode;Web;6;21,45;0,0;128,7;22,0;3,0;client289@exemple.fr;France
+CMD-100295;2024-12-30;Auvergne-Rhône-Alpes;Beauté;Web;3;62,51;0,0;187,53;59,0;3,7;client2@exemple.fr;France
+CMD-100296;2025-08-17;Hauts-de-France;Maison;Partenaire;6;27,49;0,1;148,45;28,0;3,7;client390@exemple.fr;France
+CMD-100297;2024-11-03;Auvergne-Rhône-Alpes;Beauté;Partenaire;3;45,98;0,2;110,35;34,0;3,8;client667@exemple.fr;France
+CMD-100298;2024-07-18;Auvergne-Rhône-Alpes;Mode;Web;6;47,93;0,0;287,58;48,0;4,0;client681@exemple.fr;France
+CMD-100299;2024-01-16;Île-de-France;Maison;Web;5;21,83;0,2;87,32;57,0;3,2;client79@exemple.fr;France
+CMD-100300;2024-09-11;Auvergne-Rhône-Alpes;Électronique;Web;4;64,35;0,15;218,79;26,0;4,2;client253@exemple.fr;France
+CMD-100301;2025-08-01;Auvergne-Rhône-Alpes;Maison;Magasin;3;17,61;0,15;44,91;34,0;4,7;client556@exemple.fr;France
+CMD-100302;2024-01-07;Île-de-France;Maison;Web;4;51,65;0,15;175,61;42,0;4,1;client594@exemple.fr;France
+CMD-100303;2025-09-19;Occitanie;Mode;Magasin;7;22,8;0,0;159,6;39,0;2,9;client559@exemple.fr;France
+CMD-100304;2025-01-14;Île-de-France;Beauté;Web;4;38,27;0,05;145,43;52,0;4,9;client304@exemple.fr;France
+CMD-100305;2024-04-08;Île-de-France;Beauté;Web;2;21,68;0,05;41,19;86,0;4,6;client776@exemple.fr;France
+CMD-100306;2024-07-30;Occitanie;Livres;Web;2;31,03;0,1;55,85;;3,2;client71@exemple.fr;France
+CMD-100307;2025-01-22;Île-de-France;Sport;Mobile;4;14,12;0,15;48,01;31,0;3,1;client740@exemple.fr;France
+CMD-100308;2024-08-08;Occitanie;Mode;Web;1;35,63;0,0;35,63;24,0;2,9;client845@exemple.fr;France
+CMD-100309;2024-03-17;Nouvelle-Aquitaine;Maison;Magasin;4;30,91;0,1;111,28;37,0;4,6;client616@exemple.fr;France
+CMD-100310;2025-04-11;Auvergne-Rhône-Alpes;Maison;Magasin;1;20,53;0,15;17,45;29,0;;client387@exemple.fr;France
+CMD-100311;2025-04-15;Île-de-France;Mode;Mobile;3;28,83;0,0;86,49;47,0;4,5;client343@exemple.fr;France
+CMD-100312;2024-03-24;Auvergne-Rhône-Alpes;Livres;Web;5;32,91;0,0;164,55;47,0;3,5;client392@exemple.fr;France
+CMD-100313;2024-07-15;Île-de-France;Électronique;Magasin;4;19,46;0,2;62,27;35,0;3,6;client150@exemple.fr;France
+CMD-100314;2024-06-19;Occitanie;Électronique;Web;3;27,38;0,0;82,14;;4,6;client200@exemple.fr;France
+CMD-100315;2025-04-06;Nouvelle-Aquitaine;Maison;Magasin;8;14,82;0,0;118,56;31,0;3,3;client572@exemple.fr;France
+CMD-100316;2025-05-26;Occitanie;Maison;Magasin;3;154,78;0,15;394,69;39,0;4,4;client495@exemple.fr;France
+CMD-100317;2025-05-23;Auvergne-Rhône-Alpes;Électronique;Mobile;3;62,89;0,0;188,67;49,0;2,4;client447@exemple.fr;France
+CMD-100318;2025-10-19;Grand Est;Électronique;Partenaire;6;36,28;0,1;195,91;53,0;3,6;client427@exemple.fr;France
+CMD-100319;2025-06-22;Île-de-France;Électronique;Mobile;2;68,07;0,2;108,91;58,0;5,0;client71@exemple.fr;France
+CMD-100320;2024-08-12;Hauts-de-France;Sport;Mobile;4;7,5;0,05;28,5;47,0;3,3;client781@exemple.fr;France
+CMD-100321;2024-03-16;Hauts-de-France;Livres;Web;5;5,0;0,05;23,75;55,0;4,7;client860@exemple.fr;France
+CMD-100322;2025-03-06;Auvergne-Rhône-Alpes;Électronique;Magasin;5;22,66;0,05;107,64;32,0;1,9;client221@exemple.fr;France
+CMD-100323;2025-10-03;Île-de-France;Maison;Web;4;11,42;0,0;45,68;53,0;3,3;client283@exemple.fr;France
+CMD-100324;2025-11-13;Île-de-France;Beauté;Web;2;25,39;0,0;50,78;53,0;3,6;client567@exemple.fr;France
+CMD-100325;2024-06-10;Grand Est;Maison;Magasin;4;34,6;0,05;131,48;61,0;5,0;client2@exemple.fr;France
+CMD-100326;2024-06-14;Île-de-France;Beauté;Magasin;4;57,07;0,2;182,62;;3,3;client92@exemple.fr;France
+CMD-100327;2024-01-27;Hauts-de-France;Mode;Magasin;6;13,51;0,2;64,85;29,0;5,0;client811@exemple.fr;France
+CMD-100328;2024-04-08;Occitanie;Livres;Mobile;3;39,64;0,2;95,14;52,0;5,0;client156@exemple.fr;France
+CMD-100329;2025-01-23;Auvergne-Rhône-Alpes;Maison;Magasin;3;30,27;0,0;90,81;;3,2;client519@exemple.fr;France
+CMD-100330;2025-01-17;Occitanie;Maison;Mobile;5;38,22;0,0;191,1;47,0;3,5;client794@exemple.fr;France
+CMD-100331;2024-09-16;Île-de-France;Sport;Mobile;5;20,83;0,15;88,53;55,0;4,4;client660@exemple.fr;France
+CMD-100332;2024-08-04;Auvergne-Rhône-Alpes;Électronique;Mobile;3;78,9;0,05;224,86;34,0;2,6;client245@exemple.fr;France
+CMD-100333;2025-08-03;Grand Est;Maison;Web;2;27,87;0,0;55,74;35,0;3,4;client138@exemple.fr;France
+CMD-100334;2024-11-18;Île-de-France;Beauté;Magasin;3;103,74;0,0;311,22;27,0;4,9;client646@exemple.fr;France
+CMD-100335;2025-07-19;Grand Est;Électronique;Magasin;2;17,23;0,0;34,46;34,0;4,3;client364@exemple.fr;France
+CMD-100336;2025-11-05;Grand Est;Mode;Partenaire;2;50,4;0,0;100,8;35,0;3,7;client870@exemple.fr;France
+CMD-100337;2024-08-09;Île-de-France;Livres;Web;3;28,74;0,0;86,22;32,0;3,9;client580@exemple.fr;France
+CMD-100338;2024-05-21;Occitanie;Électronique;Web;3;23,82;0,0;71,46;31,0;4,3;client10@exemple.fr;France
+CMD-100339;2025-10-29;Île-de-France;Électronique;Web;2;46,65;0,05;88,64;37,0;4,6;client226@exemple.fr;France
+CMD-100340;2025-03-20;Occitanie;Mode;Web;6;24,3;0,0;145,8;37,0;3,3;client670@exemple.fr;France
+CMD-100341;2024-07-22;Grand Est;Maison;Mobile;7;4,65;0,0;32,55;65,0;5,0;client631@exemple.fr;France
+CMD-100342;2025-03-11;Hauts-de-France;Beauté;Web;4;3,51;0,2;11,23;36,0;5,0;client667@exemple.fr;France
+CMD-100343;2024-12-26;Grand Est;Maison;Web;4;73,02;0,0;292,08;;4,4;client211@exemple.fr;France
+CMD-100344;2025-09-25;Île-de-France;Électronique;Magasin;1;70,89;0,0;70,89;34,0;3,0;client225@exemple.fr;France
+CMD-100345;2024-06-28;Occitanie;Maison;Web;5;112,3;0,1;505,35;33,0;3,2;client189@exemple.fr;France
+CMD-100346;2025-11-24;Île-de-France;Maison;Web;3;29,6;0,05;84,36;19,0;3,7;client626@exemple.fr;France
+CMD-100347;2025-10-17;Hauts-de-France;Électronique;Magasin;3;12,12;0,1;32,72;21,0;4,2;client11@exemple.fr;France
+CMD-100348;2024-05-06;Île-de-France;Mode;Magasin;5;22,34;0,0;111,7;25,0;2,2;client733@exemple.fr;France
+CMD-100349;2024-04-25;Île-de-France;Sport;Partenaire;4;30,2;0,15;102,68;43,0;4,7;client254@exemple.fr;France
+CMD-100350;2025-01-08;Île-de-France;Mode;Magasin;3;14,81;0,0;44,43;55,0;5,0;client439@exemple.fr;France
+CMD-100351;2024-02-01;Île-de-France;Maison;Partenaire;4;95,01;0,15;323,03;18,0;4,8;client222@exemple.fr;France
+CMD-100352;2024-07-28;Île-de-France;Électronique;Web;6;143,69;0,0;862,14;34,0;3,2;client383@exemple.fr;France
+CMD-100353;2024-10-31;Île-de-France;Électronique;Mobile;4;41,88;0,0;167,52;23,0;3,1;client688@exemple.fr;France
+CMD-100354;2025-11-09;Hauts-de-France;Électronique;Magasin;4;29,74;0,0;118,96;38,0;4,1;client179@exemple.fr;France
+CMD-100355;2025-11-25;Nouvelle-Aquitaine;Beauté;Magasin;2;12,1;0,0;24,2;55,0;3,7;client513@exemple.fr;France
+CMD-100356;2024-04-16;Île-de-France;Maison;Magasin;3;88,46;0,1;238,84;35,0;4,5;client52@exemple.fr;France
+CMD-100357;2025-09-16;Nouvelle-Aquitaine;Maison;Web;3;31,61;0,05;90,09;;4,5;client160@exemple.fr;France
+CMD-100358;2024-03-04;Auvergne-Rhône-Alpes;Mode;Web;5;24,47;0,0;122,35;60,0;4,8;client616@exemple.fr;France
+CMD-100359;2025-06-08;Nouvelle-Aquitaine;Électronique;Mobile;3;41,96;0,05;119,59;47,0;2,9;client511@exemple.fr;France
+CMD-100360;2025-08-14;Auvergne-Rhône-Alpes;Mode;Mobile;3;19,89;0,0;59,67;31,0;4,0;client550@exemple.fr;France
+CMD-100361;2025-09-15;Occitanie;Mode;Web;4;33,21;0,0;132,84;43,0;3,5;client203@exemple.fr;France
+CMD-100362;2024-06-05;Auvergne-Rhône-Alpes;Livres;Magasin;4;10,92;0,15;37,13;30,0;4,2;client186@exemple.fr;France
+CMD-100363;2025-09-17;Île-de-France;Électronique;Magasin;4;64,13;0,0;256,52;46,0;4,6;client383@exemple.fr;France
+CMD-100364;2024-03-22;Occitanie;Électronique;Magasin;4;27,85;0,1;100,26;48,0;5,0;client116@exemple.fr;France
+CMD-100365;2024-12-29;Nouvelle-Aquitaine;Livres;Web;1;67,43;0,0;67,43;23,0;5,0;client799@exemple.fr;France
+CMD-100366;2024-11-24;Nouvelle-Aquitaine;Sport;Mobile;4;26,03;0,0;104,12;43,0;4,2;client241@exemple.fr;France
+CMD-100367;2024-08-09;Auvergne-Rhône-Alpes;Électronique;Magasin;5;27,24;0,0;136,2;39,0;3,7;client647@exemple.fr;France
+CMD-100368;2024-01-16;Occitanie;Mode;Magasin;4;12,82;0,0;51,28;48,0;3,6;client141@exemple.fr;France
+CMD-100369;2025-06-24;Nouvelle-Aquitaine;Sport;Magasin;3;51,0;0,2;122,4;52,0;2,8;client586@exemple.fr;France
+CMD-100370;2024-08-22;Île-de-France;Beauté;Magasin;3;16,23;0,0;48,69;47,0;5,0;client184@exemple.fr;France
+CMD-100371;2025-04-08;Île-de-France;Beauté;Web;5;21,32;0,1;95,94;37,0;3,8;client254@exemple.fr;France
+CMD-100372;2024-10-14;Auvergne-Rhône-Alpes;Mode;Mobile;6;29,99;0,05;170,94;53,0;4,4;client371@exemple.fr;France
+CMD-100373;2024-09-18;Île-de-France;Électronique;Web;5;32,62;0,05;154,94;30,0;4,6;client112@exemple.fr;France
+CMD-100374;2025-09-12;Auvergne-Rhône-Alpes;Livres;Mobile;4;9,08;0,1;32,69;;3,0;client113@exemple.fr;France
+CMD-100375;2024-03-07;Île-de-France;Maison;Mobile;8;25,49;0,05;193,72;;3,1;client677@exemple.fr;France
+CMD-100376;2025-05-30;Occitanie;Beauté;Magasin;5;52,28;0,0;261,4;40,0;5,0;client311@exemple.fr;France
+CMD-100377;2025-06-06;Nouvelle-Aquitaine;Mode;Magasin;3;22,99;0,1;62,07;30,0;4,4;client511@exemple.fr;France
+CMD-100378;2024-09-22;Nouvelle-Aquitaine;Sport;Web;2;25,6;0,0;51,2;46,0;3,3;client582@exemple.fr;France
+CMD-100379;2024-07-02;Nouvelle-Aquitaine;Beauté;Web;4;33,57;0,05;127,57;15,0;3,8;client560@exemple.fr;France
+CMD-100380;2024-01-04;Auvergne-Rhône-Alpes;Mode;Magasin;5;27,44;0,0;137,2;33,0;4,8;client565@exemple.fr;France
+CMD-100381;2025-10-17;Grand Est;Sport;Web;1;14,57;0,05;13,84;47,0;4,8;client877@exemple.fr;France
+CMD-100382;2025-10-25;Nouvelle-Aquitaine;Maison;Web;2;29,21;0,0;58,42;28,0;2,5;client568@exemple.fr;France
+CMD-100383;2024-06-17;Occitanie;Mode;Partenaire;1;60,09;0,1;54,08;46,0;5,0;client314@exemple.fr;France
+CMD-100384;2024-01-23;Île-de-France;Maison;Web;7;14,36;0,0;100,52;34,0;4,7;client256@exemple.fr;France
+CMD-100385;2024-03-26;Occitanie;Électronique;Web;6;23,05;0,0;138,3;41,0;3,7;client720@exemple.fr;France
+CMD-100386;2024-02-17;Occitanie;Électronique;Web;3;11,39;0,0;34,17;49,0;2,7;client380@exemple.fr;France
+CMD-100387;2025-08-04;Nouvelle-Aquitaine;Mode;Magasin;3;57,91;0,05;165,04;53,0;4,9;client503@exemple.fr;France
+CMD-100388;2025-09-16;Nouvelle-Aquitaine;Beauté;Magasin;3;28,09;0,1;75,84;42,0;4,5;client733@exemple.fr;France
+CMD-100389;2024-04-17;Grand Est;Maison;Mobile;2;16,52;0,05;31,39;30,0;2,6;client212@exemple.fr;France
+CMD-100390;2025-06-06;Grand Est;Maison;Magasin;2;31,96;0,15;54,33;35,0;4,0;client200@exemple.fr;France
+CMD-100391;2024-05-05;Occitanie;Mode;Web;3;12,9;0,15;32,9;49,0;5,0;client48@exemple.fr;France
+CMD-100392;2024-09-14;Grand Est;Électronique;Magasin;6;14,53;0,2;69,74;28,0;4,4;client66@exemple.fr;France
+CMD-100393;2025-02-23;Grand Est;Électronique;Web;6;10,78;0,2;51,74;39,0;3,7;client554@exemple.fr;France
+CMD-100394;2025-05-18;Île-de-France;Mode;Mobile;2;14,2;0,2;22,72;36,0;3,5;client453@exemple.fr;France
+CMD-100395;2025-09-04;Occitanie;Mode;Web;4;77,49;0,15;263,47;40,0;5,0;client268@exemple.fr;France
+CMD-100396;2024-02-01;Île-de-France;Électronique;Web;4;17,94;0,05;68,17;28,0;4,7;client191@exemple.fr;France
+CMD-100397;2024-05-17;Île-de-France;Maison;Magasin;2;41,53;0,05;78,91;17,0;5,0;client626@exemple.fr;France
+CMD-100398;2024-07-15;Île-de-France;Maison;Web;4;16,69;0,1;60,08;48,0;4,3;client77@exemple.fr;France
+CMD-100399;2024-08-05;Auvergne-Rhône-Alpes;Livres;Magasin;4;50,99;0,0;203,96;54,0;4,9;client630@exemple.fr;France
+CMD-100400;2025-11-29;Île-de-France;Mode;Magasin;2;14,61;0,1;26,3;;3,3;client814@exemple.fr;France
+CMD-100401;2025-06-28;Île-de-France;Livres;Partenaire;6;30,8;0,1;166,32;46,0;4,2;client410@exemple.fr;France
+CMD-100402;2024-08-12;Île-de-France;Électronique;Web;4;31,09;0,05;118,14;55,0;4,2;client445@exemple.fr;France
+CMD-100403;2025-11-11;Nouvelle-Aquitaine;Beauté;Magasin;3;152,85;0,15;389,77;49,0;5,0;client483@exemple.fr;France
+CMD-100404;2024-12-15;Hauts-de-France;Maison;Magasin;4;46,59;0,1;167,72;36,0;4,4;client86@exemple.fr;France
+CMD-100405;2024-12-16;Grand Est;Beauté;Web;4;19,79;0,2;63,33;-1,0;3,8;client564@exemple.fr;France
+CMD-100406;2024-10-30;Auvergne-Rhône-Alpes;Beauté;Magasin;1;48,4;0,2;38,72;42,0;4,5;client329@exemple.fr;France
+CMD-100407;2024-04-10;Île-de-France;Sport;Mobile;1;133,85;0,15;113,77;44,0;2,7;client422@exemple.fr;France
+CMD-100408;2025-10-16;Hauts-de-France;Livres;Mobile;3;9,58;0,0;28,74;42,0;1,7;client21@exemple.fr;France
+CMD-100409;2024-01-10;Île-de-France;Livres;Mobile;3;16,61;0,0;49,83;39,0;4,5;client789@exemple.fr;France
+CMD-100410;2024-05-01;Grand Est;Livres;Magasin;3;25,39;0,0;76,17;;;client300@exemple.fr;France
+CMD-100411;2024-06-09;Nouvelle-Aquitaine;Électronique;Web;4;22,38;0,1;80,57;46,0;3,9;client69@exemple.fr;France
+CMD-100412;2024-07-14;Occitanie;Électronique;Mobile;3;23,74;0,2;56,98;47,0;5,0;client704@exemple.fr;France
+CMD-100413;2024-04-02;Île-de-France;Beauté;Web;7;12,03;0,2;67,37;44,0;5,0;client881@exemple.fr;France
+CMD-100414;2024-01-13;Île-de-France;Livres;Magasin;6;80,06;0,1;432,32;42,0;4,6;client468@exemple.fr;France
+CMD-100415;2025-04-19;Occitanie;Mode;Mobile;3;11,07;0,1;29,89;63,0;;client31@exemple.fr;France
+CMD-100416;2025-11-09;Auvergne-Rhône-Alpes;Maison;Mobile;2;26,05;0,2;41,68;33,0;4,9;client892@exemple.fr;France
+CMD-100417;2024-03-26;Hauts-de-France;Sport;Mobile;3;62,31;0,1;168,24;58,0;4,4;client188@exemple.fr;France
+CMD-100418;2024-07-26;Occitanie;Sport;Web;4;29,34;0,0;117,36;31,0;4,0;client217@exemple.fr;France
+CMD-100419;2024-12-20;Auvergne-Rhône-Alpes;Sport;Magasin;2;15,1;0,05;28,69;55,0;2,8;client637@exemple.fr;France
+CMD-100420;2025-10-11;Île-de-France;Mode;Web;7;11,66;0,0;81,62;57,0;4,7;client299@exemple.fr;France
+CMD-100421;2025-04-30;Auvergne-Rhône-Alpes;Livres;Mobile;7;25,51;0,1;160,71;37,0;1,9;client77@exemple.fr;France
+CMD-100422;2025-06-20;Île-de-France;Sport;Magasin;4;17,64;0,1;63,5;63,0;3,6;client614@exemple.fr;France
+CMD-100423;2025-02-10;Nouvelle-Aquitaine;Beauté;Web;1;34,59;0,0;34,59;47,0;3,8;client236@exemple.fr;France
+CMD-100424;2024-10-18;Occitanie;Électronique;Mobile;6;11,23;0,0;67,38;30,0;3,1;client775@exemple.fr;France
+CMD-100425;2024-05-19;Hauts-de-France;Livres;Magasin;5;52,94;0,0;264,7;36,0;;email-invalide;France
+CMD-100426;2025-08-28;Auvergne-Rhône-Alpes;Livres;Magasin;5;32,49;0,0;162,45;56,0;5,0;client815@exemple.fr;France
+CMD-100427;2025-07-16;Île-de-France;Mode;Partenaire;5;34,22;0,15;145,44;53,0;5,0;client651@exemple.fr;France
+CMD-100428;2024-01-18;Hauts-de-France;Sport;Magasin;6;82,17;0,1;443,72;27,0;3,5;client216@exemple.fr;France
+CMD-100429;2025-05-15;Nouvelle-Aquitaine;Sport;Magasin;2;22,06;0,2;35,3;39,0;4,0;client521@exemple.fr;France
+CMD-100430;2024-02-29;Nouvelle-Aquitaine;Sport;Web;2;18,03;0,2;28,85;44,0;3,3;client844@exemple.fr;France
+CMD-100431;2025-06-01;Occitanie;Beauté;Web;4;20,42;0,15;69,43;34,0;;client58@exemple.fr;France
+CMD-100432;2025-08-01;Hauts-de-France;Électronique;Web;2;26,19;0,0;52,38;72,0;3,6;client738@exemple.fr;France
+CMD-100433;2024-04-01;Île-de-France;Mode;Web;5;28,12;0,0;140,6;44,0;2,0;client414@exemple.fr;France
+CMD-100434;2024-10-30;Auvergne-Rhône-Alpes;Beauté;Web;4;16,75;0,0;67,0;40,0;3,9;client854@exemple.fr;France
+CMD-100435;2024-03-27;Nouvelle-Aquitaine;Mode;Magasin;6;7,27;0,0;43,62;56,0;;client188@exemple.fr;France
+CMD-100436;2025-02-01;Île-de-France;Mode;Magasin;2;20,23;0,0;40,46;;4,7;client647@exemple.fr;France
+CMD-100437;2025-10-11;Hauts-de-France;Mode;Web;5;38,55;0,0;192,75;;3,7;client870@exemple.fr;France
+CMD-100438;2024-02-26;Auvergne-Rhône-Alpes;Mode;Magasin;7;32,96;0,0;230,72;19,0;3,5;client310@exemple.fr;France
+CMD-100439;2024-10-05;Île-de-France;Mode;Mobile;2;69,39;0,15;117,96;35,0;5,0;client98@exemple.fr;France
+CMD-100440;2025-11-12;Île-de-France;Beauté;Web;3;117,78;0,05;335,67;55,0;4,0;client353@exemple.fr;France
+CMD-100441;2024-07-29;Hauts-de-France;Livres;Magasin;3;50,99;0,1;137,67;61,0;4,7;client538@exemple.fr;France
+CMD-100442;2024-04-02;Nouvelle-Aquitaine;Beauté;Web;5;78,87;0,1;354,92;31,0;3,6;client567@exemple.fr;France
+CMD-100443;2024-12-08;Île-de-France;Mode;Magasin;8;51,25;0,2;328,0;29,0;5,0;client434@exemple.fr;France
+CMD-100444;2024-12-21;Île-de-France;Livres;Magasin;5;99,18;0,0;495,9;48,0;2,5;client839@exemple.fr;France
+CMD-100445;2025-04-09;Île-de-France;Beauté;Web;4;109,46;0,0;437,84;33,0;3,4;client520@exemple.fr;France
+CMD-100446;2024-08-07;Île-de-France;Maison;Web;3;58,31;0,0;174,93;38,0;2,7;client577@exemple.fr;France
+CMD-100447;2025-10-30;Nouvelle-Aquitaine;Beauté;Mobile;4;49,13;0,05;186,69;52,0;3,4;client860@exemple.fr;France
+CMD-100448;2024-12-30;Île-de-France;Livres;Web;5;25,95;0,05;123,26;34,0;5,0;client845@exemple.fr;France
+CMD-100449;2024-07-19;Île-de-France;Sport;Magasin;2;29,11;0,15;49,49;;3,7;client307@exemple.fr;France
+CMD-100450;2025-11-03;Île-de-France;Livres;Magasin;3;23,65;0,05;67,4;24,0;4,6;client258@exemple.fr;France
+CMD-100451;2025-10-09;Occitanie;Maison;Web;6;46,29;0,0;277,74;41,0;5,0;client674@exemple.fr;France
+CMD-100452;2024-12-15;Nouvelle-Aquitaine;Livres;Magasin;1;18,1;0,05;17,2;17,0;3,9;client473@exemple.fr;France
+CMD-100453;2024-01-18;Nouvelle-Aquitaine;Mode;Magasin;4;26,21;0,2;83,87;37,0;5,0;client403@exemple.fr;France
+CMD-100454;2025-02-21;Occitanie;Beauté;Web;8;5,76;0,1;41,47;23,0;4,6;client628@exemple.fr;France
+CMD-100455;2025-01-23;Grand Est;Mode;Mobile;2;100,1;0,1;180,18;62,0;4,2;client595@exemple.fr;France
+CMD-100456;2024-04-13;Auvergne-Rhône-Alpes;Mode;Magasin;3;25,68;0,0;77,04;69,0;4,5;client822@exemple.fr;France
+CMD-100457;2025-03-19;Hauts-de-France;Mode;Magasin;1;41,22;0,0;41,22;27,0;5,0;client329@exemple.fr;France
+CMD-100458;2025-08-11;Occitanie;Mode;Web;3;83,13;0,0;249,39;44,0;3,2;client678@exemple.fr;France
+CMD-100459;2024-03-15;Île-de-France;Beauté;Web;6;36,97;0,0;221,82;29,0;2,9;client205@exemple.fr;France
+CMD-100460;2025-05-21;Hauts-de-France;Livres;Magasin;3;82,36;0,05;234,73;37,0;3,0;client843@exemple.fr;France
+CMD-100461;2024-04-08;Occitanie;Électronique;Magasin;6;12,56;0,2;60,29;64,0;5,0;client76@exemple.fr;France
+CMD-100462;2025-06-08;Nouvelle-Aquitaine;Mode;Web;2;160,48;0,05;304,91;35,0;5,0;client675@exemple.fr;France
+CMD-100463;2024-10-20;Île-de-France;Maison;Magasin;3;64,13;0,1;173,15;37,0;3,6;client92@exemple.fr;France
+CMD-100464;2024-01-05;Auvergne-Rhône-Alpes;Électronique;Magasin;7;34,69;0,15;206,41;29,0;2,3;client792@exemple.fr;France
+CMD-100465;2025-11-07;Hauts-de-France;Beauté;Web;8;81,25;0,15;552,5;56,0;3,6;client863@exemple.fr;France
+CMD-100466;2024-04-26;Île-de-France;Beauté;Mobile;5;13,22;0,1;59,49;-1,0;4,6;client736@exemple.fr;France
+CMD-100467;2025-02-21;Île-de-France;Beauté;Magasin;3;24,48;0,15;62,42;35,0;4,2;client709@exemple.fr;France
+CMD-100468;2024-05-07;Île-de-France;Sport;Magasin;6;82,35;0,0;494,1;40,0;4,0;client430@exemple.fr;France
+CMD-100469;2025-10-15;Auvergne-Rhône-Alpes;Sport;Mobile;3;8,11;0,0;24,33;32,0;3,3;client221@exemple.fr;France
+CMD-100470;2025-05-31;Hauts-de-France;Livres;Magasin;8;44,36;0,0;354,88;52,0;4,7;client887@exemple.fr;France
+CMD-100471;2025-07-17;Occitanie;Maison;Mobile;9;43,49;0,15;332,7;57,0;4,6;client476@exemple.fr;France
+CMD-100472;2024-10-29;Grand Est;Électronique;Mobile;3;118,92;0,0;356,76;23,0;4,3;client735@exemple.fr;France
+CMD-100473;2024-11-23;Auvergne-Rhône-Alpes;Sport;Web;4;9,89;0,2;31,65;68,0;4,5;client643@exemple.fr;France
+CMD-100474;2025-03-20;Auvergne-Rhône-Alpes;Mode;Magasin;4;92,46;0,0;369,84;22,0;4,3;client631@exemple.fr;France
+CMD-100475;2025-07-03;Île-de-France;Sport;Partenaire;5;20,25;0,0;101,25;58,0;4,2;client317@exemple.fr;France
+CMD-100476;2025-08-15;Île-de-France;Maison;Mobile;6;21,91;0,15;111,74;43,0;3,4;client384@exemple.fr;France
+CMD-100477;2024-01-13;Nouvelle-Aquitaine;Mode;Web;4;12,74;0,15;43,32;34,0;4,6;client396@exemple.fr;France
+CMD-100478;2025-04-09;Île-de-France;Beauté;Web;4;13,99;0,1;50,36;;4,8;client542@exemple.fr;France
+CMD-100479;2024-03-17;Île-de-France;Maison;Web;5;39,74;0,0;198,7;41,0;4,8;client646@exemple.fr;France
+CMD-100480;2024-07-20;Hauts-de-France;Sport;Mobile;6;13,75;0,0;82,5;44,0;4,2;client179@exemple.fr;France
+CMD-100481;2025-08-03;Occitanie;Maison;Mobile;5;50,31;0,0;251,55;29,0;2,9;client205@exemple.fr;France
+CMD-100482;2024-06-24;Île-de-France;Maison;Mobile;6;18,84;0,05;107,39;38,0;3,2;client44@exemple.fr;France
+CMD-100483;2025-07-11;Nouvelle-Aquitaine;Mode;Web;4;12,82;0,0;51,28;31,0;3,4;client474@exemple.fr;France
+CMD-100484;2024-11-20;Occitanie;Sport;Mobile;3;20,71;0,2;49,7;25,0;4,6;client602@exemple.fr;France
+CMD-100485;2024-06-11;Hauts-de-France;Mode;Web;3;37,93;0,2;91,03;30,0;4,3;client189@exemple.fr;France
+CMD-100486;2024-08-21;Nouvelle-Aquitaine;Électronique;Web;5;24,68;0,15;104,89;;3,2;client640@exemple.fr;France
+CMD-100487;2025-01-06;Île-de-France;Mode;Web;4;30,69;0,0;122,76;36,0;2,8;client3@exemple.fr;France
+CMD-100488;2025-06-19;Île-de-France;Électronique;Magasin;3;48,78;0,0;146,34;47,0;1,9;client779@exemple.fr;France
+CMD-100489;2025-02-28;Île-de-France;Sport;Magasin;4;63,92;0,05;242,9;43,0;1,1;client621@exemple.fr;France
+CMD-100490;2025-10-15;Nouvelle-Aquitaine;Beauté;Web;3;24,12;0,1;65,12;67,0;4,0;client615@exemple.fr;France
+CMD-100491;2025-08-30;Occitanie;Sport;Web;3;14,43;0,1;38,96;12,0;5,0;client636@exemple.fr;France
+CMD-100492;2025-06-11;Nouvelle-Aquitaine;Livres;Mobile;4;31,6;0,0;126,4;;5,0;client323@exemple.fr;France
+CMD-100493;2025-02-26;Occitanie;Sport;Web;3;41,66;0,0;124,98;41,0;2,9;client896@exemple.fr;France
+CMD-100494;2024-07-21;Auvergne-Rhône-Alpes;Beauté;Magasin;2;10,78;0,0;21,56;52,0;3,9;client672@exemple.fr;France
+CMD-100495;2024-10-15;Île-de-France;Beauté;Web;4;16,06;0,15;54,6;;2,9;client163@exemple.fr;France
+CMD-100496;2024-03-24;Île-de-France;Beauté;Web;9;18,11;0,2;130,39;39,0;3,2;client830@exemple.fr;France
+CMD-100497;2024-09-18;Auvergne-Rhône-Alpes;Sport;Web;2;25,91;0,2;41,46;43,0;3,3;client665@exemple.fr;France
+CMD-100498;2025-10-10;Occitanie;Maison;Magasin;6;17,59;0,1;94,99;31,0;3,9;client280@exemple.fr;France
+CMD-100499;2024-10-25;Grand Est;Mode;Magasin;3;49,15;0,0;147,45;49,0;3,6;client853@exemple.fr;France
+CMD-100500;2024-03-20;Île-de-France;Livres;Web;5;9,74;0,2;38,96;;4,6;client224@exemple.fr;France
+CMD-100501;2025-04-01;NOUVELLE-AQUITAINE ;Mode;Mobile;2;9,92;0,0;19,84;51,0;4,4;client580@exemple.fr;France
+CMD-100502;2025-11-04;Île-de-France;Livres;Web;3;23,72;0,0;71,16;41,0;3,5;client603@exemple.fr;France
+CMD-100503;2025-08-30;Nouvelle-Aquitaine;Beauté;Mobile;6;26,5;0,2;127,2;35,0;4,4;client866@exemple.fr;France
+CMD-100504;2024-07-10;Île-de-France;Livres;Web;3;10,82;0,05;30,84;38,0;3,0;client513@exemple.fr;France
+CMD-100505;2024-11-13;Nouvelle-Aquitaine;Sport;Mobile;9;19,6;0,0;176,4;39,0;2,6;client895@exemple.fr;France
+CMD-100506;2025-01-06;Île-de-France;Maison;Web;2;22,63;0,05;43,0;58,0;2,6;client256@exemple.fr;France
+CMD-100507;2024-06-22;Île-de-France;Sport;Magasin;2;22,75;0,0;45,5;83,0;4,4;client721@exemple.fr;France
+CMD-100508;2024-07-07;Occitanie;Mode;Magasin;3;33,33;0,0;99,99;57,0;3,5;client221@exemple.fr;France
+CMD-100509;2024-06-14;Auvergne-Rhône-Alpes;Beauté;Magasin;2;18,86;0,2;30,18;34,0;2,7;client899@exemple.fr;France
+CMD-100510;2025-11-27;Auvergne-Rhône-Alpes;Maison;Mobile;3;84,31;0,0;252,93;49,0;3,7;client687@exemple.fr;France
+CMD-100511;2025-06-06;Auvergne-Rhône-Alpes;Électronique;Web;1;42,17;0,2;33,74;50,0;3,3;client563@exemple.fr;France
+CMD-100512;2025-08-11;Grand Est;Maison;Web;4;17,03;0,05;64,71;29,0;5,0;client60@exemple.fr;France
+CMD-100513;2025-07-25;Île-de-France;Mode;Mobile;4;32,01;0,1;115,24;25,0;3,6;client447@exemple.fr;France
+CMD-100514;2025-11-02;Occitanie;Maison;Mobile;7;32,68;0,1;205,88;40,0;4,7;client130@exemple.fr;France
+CMD-100515;2024-03-14;Hauts-de-France;Sport;Magasin;3;70,13;0,05;199,87;52,0;4,9;client825@exemple.fr;France
+CMD-100516;2025-09-09;Nouvelle-Aquitaine;Maison;Magasin;6;19,68;0,0;118,08;20,0;2,9;client341@exemple.fr;France
+CMD-100517;2024-02-16;Auvergne-Rhône-Alpes;Beauté;Mobile;1;51,27;0,2;41,02;32,0;4,5;client748@exemple.fr;France
+CMD-100518;2024-11-28;Occitanie;Mode;Mobile;4;30,85;0,05;117,23;48,0;4,4;client815@exemple.fr;France
+CMD-100519;2025-02-20;Île-de-France;Livres;Mobile;3;85,12;0,1;229,82;42,0;4,2;client99@exemple.fr;France
+CMD-100520;2024-09-07;OCCITANIE ;Mode;Mobile;2;73,97;0,05;140,54;59,0;4,3;client683@exemple.fr;France
+CMD-100521;2024-04-12;Auvergne-Rhône-Alpes;Électronique;Web;5;34,39;0,1;154,76;;2,9;client273@exemple.fr;France
+CMD-100522;2024-05-14;Nouvelle-Aquitaine;Maison;Magasin;7;24,94;0,0;174,58;72,0;4,3;client98@exemple.fr;France
+CMD-100523;2025-07-31;Hauts-de-France;Beauté;Magasin;3;42,72;0,15;108,94;21,0;;client235@exemple.fr;France
+CMD-100524;2024-08-11;Île-de-France;Mode;Web;3;26,41;0,0;79,23;15,0;4,1;client495@exemple.fr;France
+CMD-100525;2024-08-05;Île-de-France;Livres;Mobile;3;97,15;0,1;262,31;40,0;4,9;client769@exemple.fr;France
+CMD-100526;2025-10-08;Auvergne-Rhône-Alpes;Livres;Magasin;3;31,66;0,1;85,48;26,0;4,7;client622@exemple.fr;France
+CMD-100527;2024-04-10;Occitanie;Mode;Web;2;22,56;0,05;42,86;40,0;4,3;client210@exemple.fr;France
+CMD-100528;2025-10-02;Auvergne-Rhône-Alpes;Mode;Magasin;3;21,72;0,0;65,16;40,0;4,4;client267@exemple.fr;France
+CMD-100529;2025-10-06;Occitanie;Maison;Web;2;12,82;0,0;25,64;38,0;4,4;client274@exemple.fr;France
+CMD-100530;2025-02-22;Occitanie;Maison;Web;2;44,24;0,0;88,48;30,0;5,0;client662@exemple.fr;France
+CMD-100531;2024-04-25;Grand Est;Électronique;Magasin;4;16,88;0,05;64,14;47,0;3,9;client467@exemple.fr;France
+CMD-100532;2024-04-19;Auvergne-Rhône-Alpes;Maison;Magasin;1;64,63;0,1;58,17;37,0;4,2;client22@exemple.fr;France
+CMD-100533;2024-07-18;Île-de-France;Mode;Magasin;3;12,12;0,05;34,54;55,0;4,8;client69@exemple.fr;France
+CMD-100534;2025-02-08;Auvergne-Rhône-Alpes;Beauté;Web;6;32,76;0,15;167,08;;3,8;client68@exemple.fr;France
+CMD-100535;2024-04-17;Occitanie;Sport;Magasin;5;67,03;0,0;335,15;28,0;2,6;client865@exemple.fr;France
+CMD-100536;2024-11-14;Île-de-France;Mode;Web;5;6,64;0,0;33,2;19,0;4,2;client454@exemple.fr;France
+CMD-100537;2024-03-21;Île-de-France;Beauté;Mobile;4;123,07;0,05;467,67;39,0;3,8;client442@exemple.fr;France
+CMD-100538;2025-01-13;Auvergne-Rhône-Alpes;Livres;Web;4;22,25;0,0;89,0;25,0;2,7;client685@exemple.fr;France
+CMD-100539;2024-01-15;Nouvelle-Aquitaine;Maison;Mobile;3;33,07;0,15;84,33;;4,7;client172@exemple.fr;France
+CMD-100540;2025-05-11;Grand Est;Maison;Web;2;44,7;0,15;75,99;48,0;5,0;client29@exemple.fr;France
+CMD-100541;2024-02-08;Auvergne-Rhône-Alpes;Mode;Web;3;49,81;0,0;149,43;18,0;2,3;client244@exemple.fr;France
+CMD-100542;2024-05-16;Île-de-France;Maison;Magasin;3;36,3;0,15;92,56;59,0;5,0;client188@exemple.fr;France
+CMD-100543;2024-05-02;Auvergne-Rhône-Alpes;Maison;Mobile;6;60,23;0,0;361,38;43,0;1,5;client718@exemple.fr;France
+CMD-100544;2025-08-04;Auvergne-Rhône-Alpes;Mode;Mobile;5;43,09;0,0;215,45;40,0;3,4;client736@exemple.fr;France
+CMD-100545;2024-02-07;Grand Est;Mode;Magasin;2;102,78;0,0;205,56;28,0;5,0;client570@exemple.fr;France
+CMD-100546;2024-10-27;Auvergne-Rhône-Alpes;Maison;Web;2;43,19;0,0;86,38;51,0;3,5;client819@exemple.fr;France
+CMD-100547;2025-02-17;Nouvelle-Aquitaine;Électronique;Web;4;118,54;0,0;474,16;41,0;3,9;client418@exemple.fr;France
+CMD-100548;2024-12-27;Grand Est;Livres;Magasin;3;56,3;0,05;160,45;32,0;4,6;client217@exemple.fr;France
+CMD-100549;2025-04-21;Occitanie;Sport;Web;6;8,47;0,15;43,2;44,0;2,7;client299@exemple.fr;France
+CMD-100550;2025-07-16;ÎLE-DE-FRANCE ;Mode;Mobile;4;186,38;0,05;708,24;19,0;4,0;client128@exemple.fr;France
+CMD-100551;2024-10-02;Occitanie;Maison;Magasin;1;20,04;0,05;19,04;20,0;4,0;client810@exemple.fr;France
+CMD-100552;2025-08-02;Auvergne-Rhône-Alpes;Maison;Mobile;5;85,36;0,0;426,8;26,0;5,0;client544@exemple.fr;France
+CMD-100553;2024-08-10;Auvergne-Rhône-Alpes;Mode;Mobile;4;30,53;0,0;122,12;46,0;2,7;client695@exemple.fr;France
+CMD-100554;2025-11-20;Grand Est;Électronique;Web;3;62,98;0,15;160,6;41,0;3,9;client254@exemple.fr;France
+CMD-100555;2024-12-19;Île-de-France;Maison;Web;3;18,51;0,15;47,2;55,0;3,4;client646@exemple.fr;France
+CMD-100556;2025-05-30;Auvergne-Rhône-Alpes;Livres;Mobile;9;46,43;0,0;417,87;29,0;2,9;client298@exemple.fr;France
+CMD-100557;2025-09-04;Île-de-France;Livres;Web;3;25,1;0,0;75,3;48,0;4,8;client401@exemple.fr;France
+CMD-100558;2025-07-08;ÎLE-DE-FRANCE ;Sport;Magasin;2;90,5;0,15;153,85;40,0;4,3;client586@exemple.fr;France
+CMD-100559;2025-08-18;Occitanie;Électronique;Mobile;4;40,73;0,0;162,92;29,0;3,3;client883@exemple.fr;France
+CMD-100560;2025-01-10;Nouvelle-Aquitaine;Électronique;Web;5;57,69;0,1;259,6;46,0;;client502@exemple.fr;France
+CMD-100561;2024-01-31;Occitanie;Mode;Mobile;4;6,59;0,15;22,41;40,0;3,7;client639@exemple.fr;France
+CMD-100562;2024-12-11;Auvergne-Rhône-Alpes;Livres;Web;5;28,22;0,15;119,93;33,0;3,8;client535@exemple.fr;France
+CMD-100563;2024-05-07;Île-de-France;Mode;Magasin;4;39,94;0,05;151,77;42,0;2,8;client381@exemple.fr;France
+CMD-100564;2025-09-14;Auvergne-Rhône-Alpes;Sport;Web;6;35,04;0,0;210,24;;3,6;client839@exemple.fr;France
+CMD-100565;2024-06-14;Occitanie;Électronique;Magasin;4;58,72;0,15;199,65;39,0;3,9;client864@exemple.fr;France
+CMD-100566;2024-06-08;NOUVELLE-AQUITAINE ;Maison;Web;4;23,19;0,1;83,48;36,0;3,4;client280@exemple.fr;France
+CMD-100567;2024-06-23;Occitanie;Électronique;Web;3;31,01;0,15;79,08;24,0;4,4;client806@exemple.fr;France
+CMD-100568;2025-03-25;Hauts-de-France;Sport;Web;5;68,5;0,05;325,38;42,0;4,2;client406@exemple.fr;France
+CMD-100569;2025-02-03;Nouvelle-Aquitaine;Maison;Web;2;6,08;0,2;9,73;31,0;3,9;client666@exemple.fr;France
+CMD-100570;2025-10-26;Auvergne-Rhône-Alpes;Électronique;Magasin;5;45,27;0,15;192,4;28,0;4,1;client465@exemple.fr;France
+CMD-100571;2024-10-18;Occitanie;Mode;Web;3;23,72;0,0;71,16;38,0;5,0;client690@exemple.fr;France
+CMD-100572;2024-07-16;Nouvelle-Aquitaine;Sport;Web;9;15,82;0,0;142,38;51,0;5,0;client784@exemple.fr;France
+CMD-100573;2024-02-04;Grand Est;Beauté;Web;4;37,92;0,15;128,93;43,0;3,3;client381@exemple.fr;France
+CMD-100574;2024-01-05;Auvergne-Rhône-Alpes;Sport;Web;4;70,75;0,0;283,0;34,0;3,0;client630@exemple.fr;France
+CMD-100575;2024-09-18;Occitanie;Électronique;Web;3;62,02;0,1;167,45;34,0;3,1;client457@exemple.fr;France
+CMD-100576;2025-10-10;Auvergne-Rhône-Alpes;Livres;Web;4;27,26;0,0;109,04;;4,8;client719@exemple.fr;France
+CMD-100577;2025-01-01;Nouvelle-Aquitaine;Livres;Magasin;3;55,31;0,0;165,93;;3,4;client173@exemple.fr;France
+CMD-100578;2025-09-17;Grand Est;Beauté;Magasin;3;55,02;0,05;156,81;51,0;4,2;client656@exemple.fr;France
+CMD-100579;2024-03-12;Grand Est;Livres;Magasin;9;28,19;0,2;202,97;17,0;5,0;client536@exemple.fr;France
+CMD-100580;2024-03-06;Île-de-France;Sport;Web;2;18,45;0,2;29,52;23,0;4,4;client406@exemple.fr;France
+CMD-100581;2025-08-06;Île-de-France;Livres;Mobile;5;19,21;0,0;96,05;34,0;4,4;client333@exemple.fr;France
+CMD-100582;2024-03-15;Nouvelle-Aquitaine;Livres;Magasin;9;53,87;0,0;484,83;69,0;4,3;client631@exemple.fr;France
+CMD-100583;2024-02-06;Occitanie;Mode;Magasin;2;29,09;0,2;46,54;63,0;3,9;client313@exemple.fr;France
+CMD-100584;2024-10-09;Grand Est;Livres;Web;2;14,41;0,2;23,06;50,0;5,0;client30@exemple.fr;France
+CMD-100585;2025-10-09;Auvergne-Rhône-Alpes;Beauté;Web;7;9,21;0,1;58,02;46,0;3,3;email-invalide;France
+CMD-100586;2025-04-27;Hauts-de-France;Livres;Magasin;4;53,64;0,1;193,1;17,0;5,0;client403@exemple.fr;France
+CMD-100587;2024-03-10;Nouvelle-Aquitaine;Mode;Web;5;20,44;0,05;97,09;43,0;3,4;client149@exemple.fr;France
+CMD-100588;2025-08-08;Île-de-France;Sport;Magasin;3;37,76;0,0;113,28;34,0;3,4;client203@exemple.fr;France
+CMD-100589;2025-08-13;Île-de-France;Beauté;Web;2;71,36;0,0;142,72;30,0;2,8;client747@exemple.fr;France
+CMD-100590;2025-07-14;Nouvelle-Aquitaine;Beauté;Web;4;11,99;0,0;47,96;43,0;3,0;client299@exemple.fr;France
+CMD-100591;2025-09-23;Île-de-France;Maison;Web;3;29,03;0,2;69,67;35,0;4,0;client254@exemple.fr;France
+CMD-100592;2024-06-16;Nouvelle-Aquitaine;Électronique;Web;5;26,59;0,0;132,95;52,0;1,6;client439@exemple.fr;France
+CMD-100593;2025-11-16;Occitanie;Livres;Web;1;39,09;0,05;37,14;16,0;3,7;client26@exemple.fr;France
+CMD-100594;2024-08-12;Auvergne-Rhône-Alpes;Maison;Web;4;71,34;0,0;285,36;42,0;3,3;client504@exemple.fr;France
+CMD-100595;2025-07-15;Île-de-France;Beauté;Magasin;4;11,82;0,0;47,28;30,0;4,5;client37@exemple.fr;France
+CMD-100596;2025-02-09;Grand Est;Électronique;Web;4;44,65;0,2;142,88;36,0;4,8;client752@exemple.fr;France
+CMD-100597;2025-06-29;Nouvelle-Aquitaine;Beauté;Magasin;5;61,69;0,0;308,45;45,0;3,2;client386@exemple.fr;France
+CMD-100598;2025-03-15;Nouvelle-Aquitaine;Livres;Mobile;3;26,3;0,15;67,06;26,0;3,8;client197@exemple.fr;France
+CMD-100599;2025-03-25;Nouvelle-Aquitaine;Maison;Mobile;3;27,22;0,15;69,41;43,0;4,0;client409@exemple.fr;France
+CMD-100600;2025-03-07;Occitanie;Électronique;Magasin;3;40,16;0,15;102,41;38,0;5,0;client158@exemple.fr;France
+CMD-100601;2025-06-29;Grand Est;Beauté;Web;6;38,14;0,0;228,84;32,0;3,1;client288@exemple.fr;France
+CMD-100602;2025-06-01;Occitanie;Électronique;Magasin;2;45,04;0,2;72,06;35,0;3,8;client118@exemple.fr;France
+CMD-100603;2024-04-04;Occitanie;Électronique;Mobile;2;44,38;0,1;79,88;39,0;3,1;client602@exemple.fr;France
+CMD-100604;2025-08-01;Île-de-France;Livres;Magasin;6;15,07;0,0;90,42;31,0;2,5;client878@exemple.fr;France
+CMD-100605;2025-01-10;Île-de-France;Livres;Web;3;59,93;0,1;161,81;41,0;4,4;client437@exemple.fr;France
+CMD-100606;2024-08-14;Nouvelle-Aquitaine;Électronique;Mobile;5;67,81;0,0;339,05;37,0;;client89@exemple.fr;France
+CMD-100607;2024-12-25;Auvergne-Rhône-Alpes;Sport;Web;2;34,13;0,0;68,26;33,0;5,0;client67@exemple.fr;France
+CMD-100608;2025-11-07;Nouvelle-Aquitaine;Mode;Mobile;4;10,53;0,0;42,12;62,0;4,7;client749@exemple.fr;France
+CMD-100609;2025-08-23;Grand Est;Mode;Web;2;27,65;0,05;52,54;46,0;5,0;client313@exemple.fr;France
+CMD-100610;2025-08-06;Auvergne-Rhône-Alpes;Sport;Web;6;34,33;0,1;185,38;36,0;4,0;client267@exemple.fr;France
+CMD-100611;2024-11-19;Île-de-France;Sport;Mobile;8;13,45;0,0;107,6;43,0;3,6;client92@exemple.fr;France
+CMD-100612;2025-07-02;Nouvelle-Aquitaine;Électronique;Magasin;1;23,29;0,0;23,29;28,0;2,6;client597@exemple.fr;France
+CMD-100613;2024-09-26;Île-de-France;Électronique;Magasin;2;11,17;0,2;17,87;35,0;5,0;client57@exemple.fr;France
+CMD-100614;2025-04-25;Nouvelle-Aquitaine;Beauté;Mobile;2;45,84;0,05;87,1;37,0;4,1;client813@exemple.fr;France
+CMD-100615;2025-03-23;Occitanie;Maison;Mobile;4;33,66;0,2;107,71;25,0;5,0;client188@exemple.fr;France
+CMD-100616;2024-06-23;Auvergne-Rhône-Alpes;Beauté;Magasin;3;9,47;0,0;28,41;46,0;2,8;client63@exemple.fr;France
+CMD-100617;2024-07-05;Occitanie;Électronique;Partenaire;3;38,32;0,0;114,96;34,0;4,1;client630@exemple.fr;France
+CMD-100618;2024-02-12;Occitanie;Beauté;Web;5;28,8;0,0;144,0;36,0;4,0;client319@exemple.fr;France
+CMD-100619;2024-04-07;Auvergne-Rhône-Alpes;Sport;Web;4;43,01;0,05;163,44;34,0;4,1;client626@exemple.fr;France
+CMD-100620;2024-10-30;Île-de-France;Livres;Mobile;2;22,78;0,15;38,73;79,0;3,6;client36@exemple.fr;France
+CMD-100621;2024-11-30;Auvergne-Rhône-Alpes;Beauté;Web;3;17,1;0,05;48,74;32,0;5,0;email-invalide;France
+CMD-100622;2024-04-25;Hauts-de-France;Sport;Mobile;3;17,47;0,0;52,41;14,0;5,0;client279@exemple.fr;France
+CMD-100623;2024-10-18;Île-de-France;Livres;Web;6;20,56;0,2;98,69;20,0;3,4;client681@exemple.fr;France
+CMD-100624;2025-02-26;Auvergne-Rhône-Alpes;Sport;Web;3;30,36;0,1;81,97;51,0;4,7;client842@exemple.fr;France
+CMD-100625;2024-06-11;Île-de-France;Livres;Web;6;33,23;0,0;199,38;58,0;1,2;client482@exemple.fr;France
+CMD-100626;2024-08-24;Auvergne-Rhône-Alpes;Beauté;Magasin;2;26,22;0,0;52,44;32,0;4,4;client301@exemple.fr;France
+CMD-100627;2024-09-14;Île-de-France;Livres;Mobile;3;22,28;0,05;63,5;58,0;2,3;client282@exemple.fr;France
+CMD-100628;2024-12-19;Nouvelle-Aquitaine;Livres;Web;2;23,43;0,1;42,17;51,0;3,6;client618@exemple.fr;France
+CMD-100629;2024-09-13;Île-de-France;Sport;Web;3;173,37;0,2;416,09;39,0;3,2;client6@exemple.fr;France
+CMD-100630;2025-05-30;Nouvelle-Aquitaine;Électronique;Web;3;17,47;0,0;52,41;38,0;3,6;client133@exemple.fr;France
+CMD-100631;2024-08-17;Île-de-France;Mode;Web;4;20,28;0,0;81,12;43,0;4,6;client582@exemple.fr;France
+CMD-100632;2024-10-30;Auvergne-Rhône-Alpes;Électronique;Magasin;8;300,58;0,2;1923,71;52,0;2,7;client24@exemple.fr;France
+CMD-100633;2024-09-22;ÎLE-DE-FRANCE ;Mode;Magasin;2;40,23;0,05;76,44;46,0;3,6;client261@exemple.fr;France
+CMD-100634;2024-05-08;Nouvelle-Aquitaine;Beauté;Web;2;11,4;0,0;22,8;32,0;3,3;client583@exemple.fr;France
+CMD-100635;2025-04-25;Grand Est;Électronique;Web;2;54,05;0,0;108,1;39,0;5,0;client225@exemple.fr;France
+CMD-100636;2024-06-13;Île-de-France;Beauté;Magasin;4;15,85;0,05;60,23;67,0;4,3;client837@exemple.fr;France
+CMD-100637;2024-07-26;Grand Est;Mode;Web;2;56,62;0,1;101,92;44,0;3,0;client877@exemple.fr;France
+CMD-100638;2025-07-08;Auvergne-Rhône-Alpes;Électronique;Web;5;25,85;0,0;129,25;52,0;3,4;client31@exemple.fr;France
+CMD-100639;2025-10-26;Occitanie;Livres;Magasin;5;22,02;0,0;110,1;48,0;5,0;client157@exemple.fr;France
+CMD-100640;2025-04-14;Nouvelle-Aquitaine;Électronique;Web;6;92,43;0,15;471,39;45,0;4,9;client816@exemple.fr;France
+CMD-100641;2025-10-03;Île-de-France;Mode;Web;2;44,54;0,2;71,26;42,0;3,6;client30@exemple.fr;France
+CMD-100642;2025-08-20;Auvergne-Rhône-Alpes;Mode;Web;2;59,21;0,05;112,5;53,0;3,7;client438@exemple.fr;France
+CMD-100643;2024-12-02;Île-de-France;Livres;Mobile;6;40,63;0,0;243,78;50,0;3,6;client854@exemple.fr;France
+CMD-100644;2025-06-23;Nouvelle-Aquitaine;Sport;Web;3;21,95;0,0;65,85;44,0;3,3;client530@exemple.fr;France
+CMD-100645;2024-08-17;Auvergne-Rhône-Alpes;Électronique;Mobile;2;45,97;0,0;91,94;32,0;2,3;client276@exemple.fr;France
+CMD-100646;2024-11-18;Hauts-de-France;Sport;Magasin;7;69,86;0,0;489,02;46,0;3,2;client6@exemple.fr;France
+CMD-100647;2025-01-09;Île-de-France;Livres;Magasin;4;32,93;0,15;111,96;40,0;5,0;client354@exemple.fr;France
+CMD-100648;2025-11-03;Grand Est;Beauté;Mobile;1;105,76;0,0;105,76;37,0;3,5;client488@exemple.fr;France
+CMD-100649;2025-08-16;Île-de-France;Maison;Web;3;54,34;0,15;138,57;76,0;4,2;client73@exemple.fr;France
+CMD-100650;2024-12-08;Occitanie;Sport;Web;5;34,76;0,0;173,8;21,0;3,9;client475@exemple.fr;France
+CMD-100651;2025-04-01;Auvergne-Rhône-Alpes;Beauté;Web;3;35,73;0,1;96,47;53,0;5,0;client364@exemple.fr;France
+CMD-100652;2024-05-21;Île-de-France;Maison;Magasin;6;32,99;0,2;158,35;30,0;4,4;client293@exemple.fr;France
+CMD-100653;2025-07-17;Île-de-France;Maison;Magasin;1;12,48;0,15;10,61;43,0;;client875@exemple.fr;France
+CMD-100654;2025-01-22;Nouvelle-Aquitaine;Livres;Mobile;2;28,13;0,15;47,82;;3,7;client804@exemple.fr;France
+CMD-100655;2025-01-07;Île-de-France;Sport;Magasin;4;34,98;0,0;139,92;28,0;3,6;client624@exemple.fr;France
+CMD-100656;2025-06-20;Occitanie;Mode;Web;5;22,39;0,1;100,76;32,0;4,1;client532@exemple.fr;France
+CMD-100657;2025-03-19;Grand Est;Sport;Web;4;37,95;0,1;136,62;41,0;3,4;client426@exemple.fr;France
+CMD-100658;2024-02-20;Auvergne-Rhône-Alpes;Mode;Web;4;30,41;0,0;121,64;30,0;3,6;client64@exemple.fr;France
+CMD-100659;2024-07-20;Île-de-France;Maison;Mobile;2;51,5;0,0;103,0;52,0;4,6;client277@exemple.fr;France
+CMD-100660;2024-05-03;Île-de-France;Livres;Web;4;47,66;0,2;152,51;34,0;3,7;client10@exemple.fr;France
+CMD-100661;2025-05-29;Île-de-France;Sport;Mobile;1;33,68;0,0;33,68;50,0;3,8;client330@exemple.fr;France
+CMD-100662;2024-01-25;Auvergne-Rhône-Alpes;Mode;Web;8;11,51;0,2;73,66;24,0;5,0;client426@exemple.fr;France
+CMD-100663;2024-05-21;Nouvelle-Aquitaine;Maison;Magasin;5;104,95;0,2;419,8;18,0;3,7;client550@exemple.fr;France
+CMD-100664;2025-02-22;Île-de-France;Électronique;Web;4;27,13;0,0;108,52;38,0;4,8;client320@exemple.fr;France
+CMD-100665;2025-05-01;Île-de-France;Mode;Mobile;4;28,31;0,15;96,25;21,0;4,3;client229@exemple.fr;France
+CMD-100666;2024-12-18;OCCITANIE ;Électronique;Web;3;23,58;0,1;63,67;61,0;4,0;client639@exemple.fr;France
+CMD-100667;2025-08-25;Auvergne-Rhône-Alpes;Beauté;Magasin;7;21,29;0,0;149,03;;2,0;client137@exemple.fr;France
+CMD-100668;2025-10-05;Occitanie;Beauté;Mobile;3;88,31;0,15;225,19;28,0;3,9;client113@exemple.fr;France
+CMD-100669;2024-04-02;Grand Est;Maison;Magasin;3;79,06;0,0;237,18;46,0;4,1;client626@exemple.fr;France
+CMD-100670;2025-10-28;Île-de-France;Maison;Web;3;40,9;0,0;122,7;33,0;5,0;client527@exemple.fr;France
+CMD-100671;2025-03-06;Occitanie;Mode;Mobile;2;27,79;0,2;44,46;21,0;4,9;client782@exemple.fr;France
+CMD-100672;2025-03-21;Hauts-de-France;Maison;Web;6;46,22;0,15;235,72;68,0;5,0;client665@exemple.fr;France
+CMD-100673;2024-03-07;Nouvelle-Aquitaine;Beauté;Web;2;31,55;0,0;63,1;28,0;2,7;client811@exemple.fr;France
+CMD-100674;2025-03-11;Nouvelle-Aquitaine;Électronique;Magasin;8;26,23;0,0;209,84;38,0;3,7;client598@exemple.fr;France
+CMD-100675;2025-05-23;Nouvelle-Aquitaine;Sport;Mobile;4;37,97;0,0;151,88;38,0;4,9;client757@exemple.fr;France
+CMD-100676;2025-02-10;Occitanie;Maison;Web;3;22,0;0,0;66,0;50,0;3,0;client153@exemple.fr;France
+CMD-100677;2024-02-29;Occitanie;Livres;Mobile;1;35,75;0,0;35,75;47,0;4,7;client478@exemple.fr;France
+CMD-100678;2025-01-01;Nouvelle-Aquitaine;Électronique;Magasin;6;34,57;0,1;186,68;30,0;4,8;client850@exemple.fr;France
+CMD-100679;2025-10-17;Nouvelle-Aquitaine;Sport;Magasin;4;45,7;0,0;182,8;37,0;4,0;client710@exemple.fr;France
+CMD-100680;2025-05-21;Nouvelle-Aquitaine;Beauté;Web;1;19,43;0,0;19,43;38,0;3,5;client363@exemple.fr;France
+CMD-100681;2024-04-06;Auvergne-Rhône-Alpes;Sport;Magasin;5;49,26;0,0;246,3;51,0;2,9;client833@exemple.fr;France
+CMD-100682;2025-11-02;Hauts-de-France;Maison;Web;4;15,89;0,2;50,85;;5,0;client281@exemple.fr;France
+CMD-100683;2025-11-02;Île-de-France;Électronique;Web;5;20,07;0,2;80,28;67,0;5,0;client22@exemple.fr;France
+CMD-100684;2024-04-28;Île-de-France;Mode;Web;5;20,69;0,15;87,93;;4,6;client717@exemple.fr;France
+CMD-100685;2025-07-14;Auvergne-Rhône-Alpes;Électronique;Mobile;7;14,15;0,0;99,05;;3,4;client371@exemple.fr;France
+CMD-100686;2024-10-11;Île-de-France;Sport;Web;8;61,01;0,05;463,68;26,0;4,0;client31@exemple.fr;France
+CMD-100687;2025-02-19;Nouvelle-Aquitaine;Mode;Web;4;15,21;0,05;57,8;;4,1;client184@exemple.fr;France
+CMD-100688;2024-11-07;Île-de-France;Sport;Web;5;18,37;0,2;73,48;30,0;4,8;client65@exemple.fr;France
+CMD-100689;2025-07-01;Nouvelle-Aquitaine;Livres;Web;6;72,15;0,15;367,96;28,0;4,9;client897@exemple.fr;France
+CMD-100690;2025-11-28;OCCITANIE ;Livres;Partenaire;7;20,1;0,2;112,56;;3,7;client763@exemple.fr;France
+CMD-100691;2025-07-10;Île-de-France;Électronique;Magasin;8;26,27;0,05;199,65;28,0;2,6;client836@exemple.fr;France
+CMD-100692;2025-10-13;Île-de-France;Livres;Magasin;5;14,75;0,2;59,0;50,0;4,5;client164@exemple.fr;France
+CMD-100693;2025-10-24;OCCITANIE ;Beauté;Mobile;4;53,68;0,15;182,51;31,0;2,7;client722@exemple.fr;France
+CMD-100694;2024-03-04;Nouvelle-Aquitaine;Maison;Web;4;54,2;0,15;184,28;29,0;4,0;client507@exemple.fr;France
+CMD-100695;2024-06-26;Auvergne-Rhône-Alpes;Sport;Mobile;1;50,26;0,1;45,23;36,0;3,6;client266@exemple.fr;France
+CMD-100696;2025-05-20;Île-de-France;Sport;Partenaire;4;43,65;0,0;174,6;54,0;4,2;client602@exemple.fr;France
+CMD-100697;2025-02-17;Île-de-France;Sport;Magasin;3;31,55;0,1;85,18;44,0;5,0;client856@exemple.fr;France
+CMD-100698;2024-02-05;Île-de-France;Sport;Magasin;5;20,76;0,0;103,8;;2,0;client415@exemple.fr;France
+CMD-100699;2024-03-07;Île-de-France;Beauté;Web;5;16,94;0,1;76,23;22,0;5,0;client27@exemple.fr;France
+CMD-100700;2024-12-30;Grand Est;Mode;Mobile;6;73,92;0,0;443,52;26,0;3,6;client758@exemple.fr;France
+CMD-100701;2025-03-07;Île-de-France;Beauté;Web;7;51,18;0,15;304,52;24,0;4,6;client170@exemple.fr;France
+CMD-100702;2024-04-27;Île-de-France;Sport;Magasin;7;18,44;0,05;122,63;58,0;2,7;client165@exemple.fr;France
+CMD-100703;2024-04-29;Hauts-de-France;Mode;Web;3;30,81;0,1;83,19;48,0;5,0;client555@exemple.fr;France
+CMD-100704;2024-03-31;Nouvelle-Aquitaine;Électronique;Magasin;3;24,29;0,0;72,87;30,0;3,8;client719@exemple.fr;France
+CMD-100705;2025-01-30;Auvergne-Rhône-Alpes;Maison;Mobile;5;13,6;0,15;57,8;34,0;4,2;client713@exemple.fr;France
+CMD-100706;2024-01-06;Occitanie;Mode;Magasin;8;33,93;0,15;230,72;30,0;2,5;client781@exemple.fr;France
+CMD-100707;2025-02-04;Grand Est;Maison;Web;5;22,4;0,0;112,0;29,0;3,9;client795@exemple.fr;France
+CMD-100708;2024-11-29;Île-de-France;Beauté;Magasin;2;15,38;0,0;30,76;;4,6;email-invalide;France
+CMD-100709;2024-11-22;Île-de-France;Maison;Mobile;7;10,64;0,1;67,03;37,0;3,9;client271@exemple.fr;France
+CMD-100710;2025-04-20;Hauts-de-France;Électronique;Magasin;4;10,03;0,2;32,1;68,0;5,0;client648@exemple.fr;France
+CMD-100711;2024-12-31;Nouvelle-Aquitaine;Livres;Mobile;2;23,1;0,15;39,27;57,0;5,0;client352@exemple.fr;France
+CMD-100712;2025-05-24;Grand Est;Électronique;Mobile;2;28,23;0,05;53,64;58,0;3,4;client644@exemple.fr;France
+CMD-100713;2025-06-18;AUVERGNE-RHÔNE-ALPES ;Maison;Mobile;6;16,24;0,0;97,44;50,0;5,0;client409@exemple.fr;France
+CMD-100714;2025-10-06;Grand Est;Maison;Web;3;47,25;0,2;113,4;36,0;4,4;client406@exemple.fr;France
+CMD-100715;2025-07-13;Auvergne-Rhône-Alpes;Livres;Magasin;6;28,62;0,2;137,38;49,0;4,4;client25@exemple.fr;France
+CMD-100716;2024-12-28;Nouvelle-Aquitaine;Beauté;Mobile;5;44,87;0,2;179,48;36,0;4,5;client547@exemple.fr;France
+CMD-100717;2024-12-10;Hauts-de-France;Maison;Mobile;4;26,36;0,0;105,44;62,0;3,9;client777@exemple.fr;France
+CMD-100718;2024-06-13;Île-de-France;Sport;Web;2;17,27;0,05;32,81;46,0;1,6;client736@exemple.fr;France
+CMD-100719;2025-02-23;Île-de-France;Sport;Web;5;32,46;0,0;162,3;44,0;3,6;client304@exemple.fr;France
+CMD-100720;2024-04-07;Occitanie;Livres;Web;1;12,38;0,2;9,9;;3,2;client609@exemple.fr;France
+CMD-100721;2025-10-13;Hauts-de-France;Sport;Mobile;3;43,71;0,2;104,9;64,0;5,0;client180@exemple.fr;France
+CMD-100722;2025-08-14;Île-de-France;Mode;Mobile;4;15,55;0,0;62,2;22,0;5,0;client570@exemple.fr;France
+CMD-100723;2024-03-24;Hauts-de-France;Mode;Magasin;4;56,98;0,0;227,92;65,0;4,6;client368@exemple.fr;France
+CMD-100724;2025-07-04;Auvergne-Rhône-Alpes;Électronique;Web;3;23,64;0,05;67,37;39,0;;client834@exemple.fr;France
+CMD-100725;2024-03-22;Auvergne-Rhône-Alpes;Mode;Web;4;63,04;0,0;252,16;23,0;2,9;client639@exemple.fr;France
+CMD-100726;2025-05-19;Auvergne-Rhône-Alpes;Mode;Mobile;5;13,66;0,05;64,88;31,0;3,4;client66@exemple.fr;France
+CMD-100727;2024-03-02;Grand Est;Beauté;Web;3;18,64;0,0;55,92;20,0;;client783@exemple.fr;France
+CMD-100728;2024-12-07;Île-de-France;Mode;Web;4;39,12;0,1;140,83;49,0;3,5;client652@exemple.fr;France
+CMD-100729;2025-04-05;Occitanie;Beauté;Web;5;67,99;0,2;271,96;28,0;2,3;client194@exemple.fr;France
+CMD-100730;2025-05-25;Île-de-France;Sport;Mobile;3;96,22;0,2;230,93;43,0;5,0;client255@exemple.fr;France
+CMD-100731;2024-10-20;Grand Est;Livres;Magasin;4;30,84;0,05;117,19;56,0;5,0;client156@exemple.fr;France
+CMD-100732;2025-10-07;Nouvelle-Aquitaine;Beauté;Web;2;108,46;0,15;184,38;32,0;5,0;client279@exemple.fr;France
+CMD-100733;2025-06-26;Île-de-France;Électronique;Web;5;24,46;0,1;110,07;38,0;5,0;client849@exemple.fr;France
+CMD-100734;2024-05-25;Île-de-France;Mode;Partenaire;3;64,66;0,0;193,98;24,0;4,9;client812@exemple.fr;France
+CMD-100735;2025-04-14;AUVERGNE-RHÔNE-ALPES ;Beauté;Web;4;15,49;0,15;52,67;36,0;4,3;client496@exemple.fr;France
+CMD-100736;2025-05-26;Auvergne-Rhône-Alpes;Mode;Web;1;40,21;0,0;40,21;74,0;1,9;client326@exemple.fr;France
+CMD-100737;2024-08-21;Hauts-de-France;Beauté;Web;5;5,82;0,1;26,19;51,0;4,1;client329@exemple.fr;France
+CMD-100738;2025-05-31;Occitanie;Sport;Web;2;13,67;0,15;23,24;38,0;4,8;client861@exemple.fr;France
+CMD-100739;2025-09-20;Auvergne-Rhône-Alpes;Beauté;Mobile;6;41,54;0,2;199,39;33,0;4,3;client180@exemple.fr;France
+CMD-100740;2025-07-25;Nouvelle-Aquitaine;Mode;Mobile;10;11,96;0,2;95,68;;4,2;client682@exemple.fr;France
+CMD-100741;2025-06-17;Auvergne-Rhône-Alpes;Sport;Web;7;40,4;0,15;240,38;43,0;3,4;client895@exemple.fr;France
+CMD-100742;2025-03-20;Île-de-France;Maison;Mobile;6;56,52;0,05;322,16;36,0;3,0;email-invalide;France
+CMD-100743;2024-07-08;Île-de-France;Maison;Web;6;21,1;0,0;126,6;;5,0;client647@exemple.fr;France
+CMD-100744;2025-07-10;Auvergne-Rhône-Alpes;Maison;Mobile;4;15,21;0,05;57,8;29,0;5,0;client809@exemple.fr;France
+CMD-100745;2024-09-11;Occitanie;Livres;Web;4;21,5;0,2;68,8;29,0;4,4;client196@exemple.fr;France
+CMD-100746;2025-01-07;Île-de-France;Sport;Web;2;15,24;0,0;30,48;46,0;4,1;client885@exemple.fr;France
+CMD-100747;2024-08-08;Occitanie;Sport;Mobile;5;27,91;0,05;132,57;26,0;3,1;client83@exemple.fr;France
+CMD-100748;2024-08-07;Île-de-France;Sport;Mobile;4;32,18;0,1;115,85;50,0;4,7;client13@exemple.fr;France
+CMD-100749;2024-04-20;Nouvelle-Aquitaine;Sport;Mobile;3;24,19;0,0;72,57;41,0;5,0;client180@exemple.fr;France
+CMD-100750;2025-11-03;Île-de-France;Livres;Magasin;2;96,74;0,1;174,13;17,0;2,7;client548@exemple.fr;France
+CMD-100751;2024-04-13;Auvergne-Rhône-Alpes;Sport;Mobile;8;18,11;0,0;144,88;42,0;4,2;client223@exemple.fr;France
+CMD-100752;2024-03-01;Île-de-France;Sport;Magasin;5;79,36;0,0;396,8;19,0;4,3;client570@exemple.fr;France
+CMD-100753;2025-10-17;Auvergne-Rhône-Alpes;Mode;Web;5;14,46;0,1;65,07;50,0;4,6;client100@exemple.fr;France
+CMD-100754;2025-01-23;Île-de-France;Mode;Magasin;5;31,53;0,0;157,65;38,0;5,0;client627@exemple.fr;France
+CMD-100755;2024-11-02;Auvergne-Rhône-Alpes;Sport;Magasin;4;68,59;0,0;274,36;65,0;5,0;client207@exemple.fr;France
+CMD-100756;2025-05-31;Nouvelle-Aquitaine;Électronique;Magasin;1;66,15;0,05;62,84;;3,7;client471@exemple.fr;France
+CMD-100757;2024-09-25;Île-de-France;Livres;Mobile;4;22,33;0,1;80,39;27,0;4,7;client105@exemple.fr;France
+CMD-100758;2024-03-30;Nouvelle-Aquitaine;Mode;Magasin;4;44,19;0,0;176,76;15,0;3,9;client873@exemple.fr;France
+CMD-100759;2025-05-25;Occitanie;Mode;Web;3;40,24;0,0;120,72;31,0;3,2;client340@exemple.fr;France
+CMD-100760;2024-05-03;Occitanie;Mode;Web;1;20,53;0,0;20,53;25,0;4,0;client544@exemple.fr;France
+CMD-100761;2025-01-22;Occitanie;Mode;Mobile;5;46,12;0,05;219,07;65,0;4,6;client438@exemple.fr;France
+CMD-100762;2025-10-26;Auvergne-Rhône-Alpes;Beauté;Web;3;110,36;0,0;331,08;41,0;4,0;client536@exemple.fr;France
+CMD-100763;2025-10-17;Nouvelle-Aquitaine;Électronique;Mobile;2;41,69;0,0;83,38;53,0;3,0;client410@exemple.fr;France
+CMD-100764;2024-09-09;Nouvelle-Aquitaine;Électronique;Web;3;44,54;0,05;126,94;37,0;3,5;client66@exemple.fr;France
+CMD-100765;2025-06-30;Nouvelle-Aquitaine;Beauté;Web;6;47,97;0,15;244,65;39,0;3,8;client746@exemple.fr;France
+CMD-100766;2025-03-04;Île-de-France;Beauté;Mobile;4;10,78;0,1;38,81;41,0;3,3;client578@exemple.fr;France
+CMD-100767;2024-12-01;Nouvelle-Aquitaine;Sport;Web;6;41,35;0,0;248,1;55,0;4,1;client229@exemple.fr;France
+CMD-100768;2024-04-07;Île-de-France;Mode;Mobile;4;14,71;0,05;55,9;45,0;4,3;client76@exemple.fr;France
+CMD-100769;2024-09-20;Auvergne-Rhône-Alpes;Sport;Web;6;19,83;0,0;118,98;27,0;4,7;client798@exemple.fr;France
+CMD-100770;2025-04-01;Île-de-France;Beauté;Magasin;6;136,1;0,0;816,6;;;client299@exemple.fr;France
+CMD-100771;2025-11-21;Île-de-France;Sport;Magasin;3;25,1;0,05;71,54;37,0;3,4;client817@exemple.fr;France
+CMD-100772;2024-01-04;Occitanie;Livres;Mobile;4;17,85;0,1;64,26;35,0;5,0;client689@exemple.fr;France
+CMD-100773;2025-05-17;Hauts-de-France;Sport;Web;3;67,14;0,05;191,35;4,0;3,8;client863@exemple.fr;France
+CMD-100774;2025-08-15;Île-de-France;Sport;Web;2;15,43;0,2;24,69;49,0;4,4;client594@exemple.fr;France
+CMD-100775;2025-10-27;Occitanie;Livres;Magasin;5;21,91;0,1;98,6;42,0;3,9;client163@exemple.fr;France
+CMD-100776;2024-10-23;Occitanie;Sport;Partenaire;4;71,83;0,0;287,32;42,0;4,8;client32@exemple.fr;France
+CMD-100777;2024-03-23;Grand Est;Électronique;Mobile;2;30,87;0,05;58,65;36,0;5,0;client221@exemple.fr;France
+CMD-100778;2024-07-08;Nouvelle-Aquitaine;Maison;Mobile;3;10,04;0,1;27,11;34,0;5,0;client395@exemple.fr;France
+CMD-100779;2025-08-18;Île-de-France;Beauté;Magasin;1;43,85;0,0;43,85;36,0;3,8;client561@exemple.fr;France
+CMD-100780;2025-09-06;Île-de-France;Sport;Magasin;2;22,7;0,0;45,4;47,0;3,0;client806@exemple.fr;France
+CMD-100781;2025-03-21;Occitanie;Électronique;Mobile;7;88,05;0,2;493,08;49,0;5,0;client127@exemple.fr;France
+CMD-100782;2024-03-26;Île-de-France;Beauté;Mobile;5;19,6;0,0;98,0;38,0;4,6;client571@exemple.fr;France
+CMD-100783;2024-03-26;Grand Est;Beauté;Mobile;6;62,54;0,05;356,48;53,0;3,5;client77@exemple.fr;France
+CMD-100784;2024-11-30;Grand Est;Sport;Mobile;3;103,85;0,0;311,55;40,0;5,0;client433@exemple.fr;France
+CMD-100785;2025-02-15;Grand Est;Mode;Mobile;4;16,52;0,0;66,08;34,0;3,3;client67@exemple.fr;France
+CMD-100786;2024-01-23;Île-de-France;Livres;Web;7;26,17;0,0;183,19;44,0;5,0;client337@exemple.fr;France
+CMD-100787;2025-04-25;Nouvelle-Aquitaine;Électronique;Web;5;39,33;0,15;167,15;23,0;5,0;client545@exemple.fr;France
+CMD-100788;2025-01-16;Nouvelle-Aquitaine;Maison;Partenaire;5;16,44;0,2;65,76;44,0;3,6;client665@exemple.fr;France
+CMD-100789;2024-01-09;Île-de-France;Mode;Magasin;5;36,21;0,1;162,95;21,0;4,6;client724@exemple.fr;France
+CMD-100790;2024-03-07;Île-de-France;Mode;Web;5;25,6;0,15;108,8;28,0;5,0;client472@exemple.fr;France
+CMD-100791;2024-11-14;Île-de-France;Maison;Magasin;3;25,24;0,1;68,15;15,0;5,0;client233@exemple.fr;France
+CMD-100792;2025-05-20;Auvergne-Rhône-Alpes;Électronique;Magasin;3;31,01;0,1;83,73;39,0;3,4;client821@exemple.fr;France
+CMD-100793;2025-07-31;Grand Est;Beauté;Mobile;3;31,5;0,0;94,5;62,0;5,0;client840@exemple.fr;France
+CMD-100794;2024-10-28;Hauts-de-France;Mode;Mobile;2;33,61;0,0;67,22;39,0;3,8;email-invalide;France
+CMD-100795;2024-07-25;Île-de-France;Livres;Web;3;19,7;0,0;59,1;49,0;2,7;client712@exemple.fr;France
+CMD-100796;2025-11-08;Occitanie;Sport;Magasin;3;20,32;0,2;48,77;72,0;4,3;client700@exemple.fr;France
+CMD-100797;2024-11-16;Île-de-France;Mode;Web;7;27,58;0,05;183,41;46,0;4,0;client70@exemple.fr;France
+CMD-100798;2024-08-08;Île-de-France;Sport;Mobile;5;29,04;0,15;123,42;31,0;3,3;client515@exemple.fr;France
+CMD-100799;2024-11-05;Île-de-France;Sport;Web;2;22,04;0,0;44,08;33,0;4,1;client367@exemple.fr;France

@@ -1,0 +1,4544 @@
+{
+ "meta": {
+  "source": "demo",
+  "version": 1
+ },
+ "commandes": [
+  {
+   "id": "CMD-100000",
+   "date": "2024-03-03",
+   "client": {
+    "email": "client720@exemple.fr",
+    "age": 21.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 20.26
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100001",
+   "date": "2025-06-25",
+   "client": {
+    "email": "client107@exemple.fr",
+    "age": 24.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 32.31
+   },
+   "quantite": 4,
+   "tags": []
+  },
+  {
+   "id": "CMD-100002",
+   "date": "2025-04-03",
+   "client": {
+    "email": "client412@exemple.fr",
+    "age": 31.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 19.04
+   },
+   "quantite": 2,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100003",
+   "date": "2024-11-03",
+   "client": {
+    "email": "client412@exemple.fr",
+    "age": 13.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 39.59
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100004",
+   "date": "2024-10-30",
+   "client": {
+    "email": "client241@exemple.fr",
+    "age": 59.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 18.99
+   },
+   "quantite": 1,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100005",
+   "date": "2025-08-24",
+   "client": {
+    "email": "client762@exemple.fr",
+    "age": 46.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 18.53
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100006",
+   "date": "2024-03-01",
+   "client": {
+    "email": "client170@exemple.fr",
+    "age": 41.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 40.02
+   },
+   "quantite": 2,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100007",
+   "date": "2025-05-03",
+   "client": {
+    "email": "client65@exemple.fr",
+    "age": 13.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 27.21
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100008",
+   "date": "2024-05-21",
+   "client": {
+    "email": "client211@exemple.fr",
+    "age": 17.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 7.77
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100009",
+   "date": "2024-03-06",
+   "client": {
+    "email": "client890@exemple.fr",
+    "age": 41.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 10.82
+   },
+   "quantite": 6,
+   "tags": []
+  },
+  {
+   "id": "CMD-100010",
+   "date": "2025-01-03",
+   "client": {
+    "email": "client102@exemple.fr",
+    "age": 67.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 13.42
+   },
+   "quantite": 7,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100011",
+   "date": "2025-11-13",
+   "client": {
+    "email": "client523@exemple.fr",
+    "age": 32.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 16.15
+   },
+   "quantite": 4,
+   "tags": []
+  },
+  {
+   "id": "CMD-100012",
+   "date": "2025-05-30",
+   "client": {
+    "email": "client165@exemple.fr",
+    "age": 52.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 40.05
+   },
+   "quantite": 2,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100013",
+   "date": "2025-06-16",
+   "client": {
+    "email": "client356@exemple.fr",
+    "age": 35.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 34.93
+   },
+   "quantite": 1,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100014",
+   "date": "2025-05-17",
+   "client": {
+    "email": "client497@exemple.fr",
+    "age": 42.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 63.16
+   },
+   "quantite": 2,
+   "tags": []
+  },
+  {
+   "id": "CMD-100015",
+   "date": "2025-07-04",
+   "client": {
+    "email": "client18@exemple.fr",
+    "age": 57.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 50.75
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100016",
+   "date": "2024-12-25",
+   "client": {
+    "email": "client217@exemple.fr",
+    "age": 37.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 63.46
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100017",
+   "date": "2024-03-30",
+   "client": {
+    "email": "client528@exemple.fr",
+    "age": 32.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 45.87
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100018",
+   "date": "2025-08-10",
+   "client": {
+    "email": "client14@exemple.fr",
+    "age": null
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 34.7
+   },
+   "quantite": 1,
+   "tags": []
+  },
+  {
+   "id": "CMD-100019",
+   "date": "2024-11-11",
+   "client": {
+    "email": "client445@exemple.fr",
+    "age": 42.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 64.69
+   },
+   "quantite": 6,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100020",
+   "date": "2024-12-16",
+   "client": {
+    "email": "client543@exemple.fr",
+    "age": null
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 57.03
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100021",
+   "date": "2024-09-16",
+   "client": {
+    "email": "client194@exemple.fr",
+    "age": 32.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 38.99
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100022",
+   "date": "2024-05-07",
+   "client": {
+    "email": "client146@exemple.fr",
+    "age": 59.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 72.95
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100023",
+   "date": "2025-10-10",
+   "client": {
+    "email": "client441@exemple.fr",
+    "age": 45.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 5.8
+   },
+   "quantite": 6,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100024",
+   "date": "2025-07-01",
+   "client": {
+    "email": "client647@exemple.fr",
+    "age": 47.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 24.45
+   },
+   "quantite": 5,
+   "tags": []
+  },
+  {
+   "id": "CMD-100025",
+   "date": "2025-03-26",
+   "client": {
+    "email": "client12@exemple.fr",
+    "age": 43.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 24.19
+   },
+   "quantite": 4,
+   "tags": []
+  },
+  {
+   "id": "CMD-100026",
+   "date": "2024-10-08",
+   "client": {
+    "email": "client304@exemple.fr",
+    "age": 34.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 67.15
+   },
+   "quantite": 4,
+   "tags": []
+  },
+  {
+   "id": "CMD-100027",
+   "date": "2025-07-29",
+   "client": {
+    "email": "client899@exemple.fr",
+    "age": 41.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 90.02
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100028",
+   "date": "2025-01-16",
+   "client": {
+    "email": "client302@exemple.fr",
+    "age": 35.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 10.86
+   },
+   "quantite": 7,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100029",
+   "date": "2024-11-06",
+   "client": {
+    "email": "client299@exemple.fr",
+    "age": 53.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 80.46
+   },
+   "quantite": 6,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100030",
+   "date": "2024-11-11",
+   "client": {
+    "email": "client664@exemple.fr",
+    "age": 38.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 13.2
+   },
+   "quantite": 5,
+   "tags": []
+  },
+  {
+   "id": "CMD-100031",
+   "date": "2024-06-08",
+   "client": {
+    "email": "client432@exemple.fr",
+    "age": 22.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 13.48
+   },
+   "quantite": 2,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100032",
+   "date": "2024-03-05",
+   "client": {
+    "email": "client352@exemple.fr",
+    "age": 19.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 25.43
+   },
+   "quantite": 6,
+   "tags": []
+  },
+  {
+   "id": "CMD-100033",
+   "date": "2025-01-23",
+   "client": {
+    "email": "client706@exemple.fr",
+    "age": 19.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 23.98
+   },
+   "quantite": 6,
+   "tags": []
+  },
+  {
+   "id": "CMD-100034",
+   "date": "2025-09-13",
+   "client": {
+    "email": "client28@exemple.fr",
+    "age": 49.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 10.07
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100035",
+   "date": "2024-02-14",
+   "client": {
+    "email": "client641@exemple.fr",
+    "age": 26.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 47.22
+   },
+   "quantite": 2,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100036",
+   "date": "2025-08-23",
+   "client": {
+    "email": "client343@exemple.fr",
+    "age": 45.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 48.21
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100037",
+   "date": "2025-08-02",
+   "client": {
+    "email": "client799@exemple.fr",
+    "age": 43.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 62.67
+   },
+   "quantite": 4,
+   "tags": []
+  },
+  {
+   "id": "CMD-100038",
+   "date": "2024-07-12",
+   "client": {
+    "email": "client652@exemple.fr",
+    "age": 40.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 22.12
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100039",
+   "date": "2025-03-18",
+   "client": {
+    "email": "client847@exemple.fr",
+    "age": 47.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 29.15
+   },
+   "quantite": 2,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100040",
+   "date": "2024-04-25",
+   "client": {
+    "email": "client116@exemple.fr",
+    "age": 43.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 29.33
+   },
+   "quantite": 5,
+   "tags": []
+  },
+  {
+   "id": "CMD-100041",
+   "date": "2025-06-14",
+   "client": {
+    "email": "client171@exemple.fr",
+    "age": 6.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 97.67
+   },
+   "quantite": 5,
+   "tags": []
+  },
+  {
+   "id": "CMD-100042",
+   "date": "2025-05-05",
+   "client": {
+    "email": "client812@exemple.fr",
+    "age": 37.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 4.12
+   },
+   "quantite": 5,
+   "tags": []
+  },
+  {
+   "id": "CMD-100043",
+   "date": "2024-09-05",
+   "client": {
+    "email": "client351@exemple.fr",
+    "age": 47.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 15.34
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100044",
+   "date": "2024-02-17",
+   "client": {
+    "email": "client734@exemple.fr",
+    "age": 62.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 30.08
+   },
+   "quantite": 4,
+   "tags": []
+  },
+  {
+   "id": "CMD-100045",
+   "date": "2025-11-10",
+   "client": {
+    "email": "client618@exemple.fr",
+    "age": 63.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 14.01
+   },
+   "quantite": 2,
+   "tags": []
+  },
+  {
+   "id": "CMD-100046",
+   "date": "2024-11-07",
+   "client": {
+    "email": "client450@exemple.fr",
+    "age": 23.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 25.01
+   },
+   "quantite": 5,
+   "tags": []
+  },
+  {
+   "id": "CMD-100047",
+   "date": "2025-09-17",
+   "client": {
+    "email": "client41@exemple.fr",
+    "age": 36.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 27.43
+   },
+   "quantite": 4,
+   "tags": []
+  },
+  {
+   "id": "CMD-100048",
+   "date": "2025-04-19",
+   "client": {
+    "email": "client67@exemple.fr",
+    "age": 21.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 18.91
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100049",
+   "date": "2025-06-28",
+   "client": {
+    "email": "client645@exemple.fr",
+    "age": 61.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 31.35
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100050",
+   "date": "2025-06-15",
+   "client": {
+    "email": "client88@exemple.fr",
+    "age": 54.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 46.51
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100051",
+   "date": "2024-05-16",
+   "client": {
+    "email": "client5@exemple.fr",
+    "age": null
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 25.4
+   },
+   "quantite": 6,
+   "tags": []
+  },
+  {
+   "id": "CMD-100052",
+   "date": "2024-09-11",
+   "client": {
+    "email": "client198@exemple.fr",
+    "age": 43.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 21.82
+   },
+   "quantite": 2,
+   "tags": []
+  },
+  {
+   "id": "CMD-100053",
+   "date": "2024-11-22",
+   "client": {
+    "email": "client822@exemple.fr",
+    "age": 59.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 26.68
+   },
+   "quantite": 7,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100054",
+   "date": "2024-12-14",
+   "client": {
+    "email": "client564@exemple.fr",
+    "age": 57.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 29.81
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100055",
+   "date": "2024-01-31",
+   "client": {
+    "email": "client646@exemple.fr",
+    "age": 56.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 8.86
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100056",
+   "date": "2025-01-17",
+   "client": {
+    "email": "client587@exemple.fr",
+    "age": 47.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 41.39
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100057",
+   "date": "2024-04-18",
+   "client": {
+    "email": "client509@exemple.fr",
+    "age": 36.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 21.85
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100058",
+   "date": "2025-06-04",
+   "client": {
+    "email": "client231@exemple.fr",
+    "age": 51.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 72.46
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100059",
+   "date": "2025-04-23",
+   "client": {
+    "email": "client386@exemple.fr",
+    "age": null
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 45.32
+   },
+   "quantite": 5,
+   "tags": []
+  },
+  {
+   "id": "CMD-100060",
+   "date": "2025-10-07",
+   "client": {
+    "email": "client490@exemple.fr",
+    "age": 39.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 67.97
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100061",
+   "date": "2025-06-05",
+   "client": {
+    "email": "client889@exemple.fr",
+    "age": 36.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 14.77
+   },
+   "quantite": 6,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100062",
+   "date": "2024-09-13",
+   "client": {
+    "email": "client809@exemple.fr",
+    "age": 56.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 23.1
+   },
+   "quantite": 4,
+   "tags": []
+  },
+  {
+   "id": "CMD-100063",
+   "date": "2025-11-08",
+   "client": {
+    "email": "client663@exemple.fr",
+    "age": 63.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 12.56
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100064",
+   "date": "2024-10-14",
+   "client": {
+    "email": "client732@exemple.fr",
+    "age": 31.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 18.29
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100065",
+   "date": "2024-08-16",
+   "client": {
+    "email": "client726@exemple.fr",
+    "age": 38.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 71.99
+   },
+   "quantite": 6,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100066",
+   "date": "2025-09-25",
+   "client": {
+    "email": "client601@exemple.fr",
+    "age": null
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 84.88
+   },
+   "quantite": 6,
+   "tags": []
+  },
+  {
+   "id": "CMD-100067",
+   "date": "2024-09-16",
+   "client": {
+    "email": "client743@exemple.fr",
+    "age": 47.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 13.41
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100068",
+   "date": "2024-02-23",
+   "client": {
+    "email": "client66@exemple.fr",
+    "age": null
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 21.74
+   },
+   "quantite": 7,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100069",
+   "date": "2024-11-24",
+   "client": {
+    "email": "client20@exemple.fr",
+    "age": 65.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 28.41
+   },
+   "quantite": 6,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100070",
+   "date": "2025-07-10",
+   "client": {
+    "email": "client400@exemple.fr",
+    "age": 46.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 45.15
+   },
+   "quantite": 5,
+   "tags": []
+  },
+  {
+   "id": "CMD-100071",
+   "date": "2024-05-12",
+   "client": {
+    "email": "client50@exemple.fr",
+    "age": 48.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 8.74
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100072",
+   "date": "2024-11-20",
+   "client": {
+    "email": "client306@exemple.fr",
+    "age": 64.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 9.76
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100073",
+   "date": "2024-03-31",
+   "client": {
+    "email": "client179@exemple.fr",
+    "age": 35.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 42.21
+   },
+   "quantite": 2,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100074",
+   "date": "2025-04-25",
+   "client": {
+    "email": "client861@exemple.fr",
+    "age": 40.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 7.66
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100075",
+   "date": "2024-11-28",
+   "client": {
+    "email": "client590@exemple.fr",
+    "age": 25.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 21.92
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100076",
+   "date": "2024-08-19",
+   "client": {
+    "email": "client38@exemple.fr",
+    "age": null
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 33.56
+   },
+   "quantite": 2,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100077",
+   "date": "2024-06-07",
+   "client": {
+    "email": "client561@exemple.fr",
+    "age": 22.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 40.08
+   },
+   "quantite": 4,
+   "tags": []
+  },
+  {
+   "id": "CMD-100078",
+   "date": "2025-01-30",
+   "client": {
+    "email": "client659@exemple.fr",
+    "age": 51.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 27.13
+   },
+   "quantite": 6,
+   "tags": []
+  },
+  {
+   "id": "CMD-100079",
+   "date": "2025-04-13",
+   "client": {
+    "email": "client293@exemple.fr",
+    "age": null
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 23.2
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100080",
+   "date": "2025-10-20",
+   "client": {
+    "email": "client794@exemple.fr",
+    "age": 37.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 54.12
+   },
+   "quantite": 7,
+   "tags": []
+  },
+  {
+   "id": "CMD-100081",
+   "date": "2024-11-02",
+   "client": {
+    "email": "client875@exemple.fr",
+    "age": 40.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 36.59
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100082",
+   "date": "2024-04-22",
+   "client": {
+    "email": "client882@exemple.fr",
+    "age": 51.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 19.05
+   },
+   "quantite": 10,
+   "tags": []
+  },
+  {
+   "id": "CMD-100083",
+   "date": "2025-08-05",
+   "client": {
+    "email": "client84@exemple.fr",
+    "age": 26.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 30.77
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100084",
+   "date": "2025-03-16",
+   "client": {
+    "email": "client404@exemple.fr",
+    "age": null
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 39.18
+   },
+   "quantite": 4,
+   "tags": []
+  },
+  {
+   "id": "CMD-100085",
+   "date": "2025-05-05",
+   "client": {
+    "email": "client699@exemple.fr",
+    "age": 50.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 99.76
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100086",
+   "date": "2024-03-09",
+   "client": {
+    "email": "client399@exemple.fr",
+    "age": 18.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 51.96
+   },
+   "quantite": 4,
+   "tags": []
+  },
+  {
+   "id": "CMD-100087",
+   "date": "2024-08-06",
+   "client": {
+    "email": "client433@exemple.fr",
+    "age": 50.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 70.12
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100088",
+   "date": "2025-06-21",
+   "client": {
+    "email": "client296@exemple.fr",
+    "age": 19.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 19.54
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100089",
+   "date": "2025-08-05",
+   "client": {
+    "email": "client377@exemple.fr",
+    "age": 39.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 20.76
+   },
+   "quantite": 5,
+   "tags": []
+  },
+  {
+   "id": "CMD-100090",
+   "date": "2024-10-31",
+   "client": {
+    "email": "client625@exemple.fr",
+    "age": 26.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 25.41
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100091",
+   "date": "2025-07-17",
+   "client": {
+    "email": "client23@exemple.fr",
+    "age": 60.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 27.1
+   },
+   "quantite": 5,
+   "tags": []
+  },
+  {
+   "id": "CMD-100092",
+   "date": "2025-08-12",
+   "client": {
+    "email": "client719@exemple.fr",
+    "age": 150.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 14.8
+   },
+   "quantite": 8,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100093",
+   "date": "2024-09-28",
+   "client": {
+    "email": "client655@exemple.fr",
+    "age": 20.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 72.69
+   },
+   "quantite": 4,
+   "tags": []
+  },
+  {
+   "id": "CMD-100094",
+   "date": "2025-09-20",
+   "client": {
+    "email": "client125@exemple.fr",
+    "age": 43.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 55.61
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100095",
+   "date": "2024-07-20",
+   "client": {
+    "email": "client694@exemple.fr",
+    "age": 36.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 24.19
+   },
+   "quantite": 7,
+   "tags": []
+  },
+  {
+   "id": "CMD-100096",
+   "date": "2024-06-16",
+   "client": {
+    "email": "client469@exemple.fr",
+    "age": null
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 46.96
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100097",
+   "date": "2025-04-22",
+   "client": {
+    "email": "client287@exemple.fr",
+    "age": 48.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 35.02
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100098",
+   "date": "2025-03-21",
+   "client": {
+    "email": "client410@exemple.fr",
+    "age": 15.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 49.59
+   },
+   "quantite": 2,
+   "tags": []
+  },
+  {
+   "id": "CMD-100099",
+   "date": "2024-04-07",
+   "client": {
+    "email": "client465@exemple.fr",
+    "age": 28.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 11.69
+   },
+   "quantite": 2,
+   "tags": []
+  },
+  {
+   "id": "CMD-100100",
+   "date": "2025-08-05",
+   "client": {
+    "email": "client190@exemple.fr",
+    "age": 34.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 27.06
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100101",
+   "date": "2024-05-19",
+   "client": {
+    "email": "client546@exemple.fr",
+    "age": 51.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 28.77
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100102",
+   "date": "2025-07-17",
+   "client": {
+    "email": "client566@exemple.fr",
+    "age": 58.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 46.37
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100103",
+   "date": "2024-01-06",
+   "client": {
+    "email": "client331@exemple.fr",
+    "age": 55.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 19.3
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100104",
+   "date": "2025-07-11",
+   "client": {
+    "email": "client415@exemple.fr",
+    "age": null
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 5.21
+   },
+   "quantite": 4,
+   "tags": []
+  },
+  {
+   "id": "CMD-100105",
+   "date": "2025-07-04",
+   "client": {
+    "email": "client554@exemple.fr",
+    "age": 9.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 14.05
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100106",
+   "date": "2025-06-30",
+   "client": {
+    "email": "client453@exemple.fr",
+    "age": 46.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 28.71
+   },
+   "quantite": 2,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100107",
+   "date": "2025-04-10",
+   "client": {
+    "email": "client391@exemple.fr",
+    "age": 60.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 31.33
+   },
+   "quantite": 5,
+   "tags": []
+  },
+  {
+   "id": "CMD-100108",
+   "date": "2024-11-26",
+   "client": {
+    "email": "client860@exemple.fr",
+    "age": 57.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 97.38
+   },
+   "quantite": 7,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100109",
+   "date": "2025-05-08",
+   "client": {
+    "email": "client790@exemple.fr",
+    "age": 47.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 45.06
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100110",
+   "date": "2024-07-12",
+   "client": {
+    "email": "client342@exemple.fr",
+    "age": 26.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 31.72
+   },
+   "quantite": 6,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100111",
+   "date": "2025-06-30",
+   "client": {
+    "email": "client646@exemple.fr",
+    "age": 34.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 29.29
+   },
+   "quantite": 1,
+   "tags": []
+  },
+  {
+   "id": "CMD-100112",
+   "date": "2025-01-23",
+   "client": {
+    "email": "client729@exemple.fr",
+    "age": 66.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 64.91
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100113",
+   "date": "2024-11-17",
+   "client": {
+    "email": "client100@exemple.fr",
+    "age": 23.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 19.82
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100114",
+   "date": "2024-12-19",
+   "client": {
+    "email": "client533@exemple.fr",
+    "age": 26.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 27.16
+   },
+   "quantite": 5,
+   "tags": []
+  },
+  {
+   "id": "CMD-100115",
+   "date": "2025-02-02",
+   "client": {
+    "email": "client719@exemple.fr",
+    "age": 53.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 13.98
+   },
+   "quantite": 1,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100116",
+   "date": "2024-01-27",
+   "client": {
+    "email": "client52@exemple.fr",
+    "age": 35.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 80.9
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100117",
+   "date": "2024-04-07",
+   "client": {
+    "email": "client304@exemple.fr",
+    "age": 26.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 39.44
+   },
+   "quantite": 5,
+   "tags": []
+  },
+  {
+   "id": "CMD-100118",
+   "date": "2024-06-20",
+   "client": {
+    "email": "client718@exemple.fr",
+    "age": null
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 18.26
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100119",
+   "date": "2024-03-21",
+   "client": {
+    "email": "client842@exemple.fr",
+    "age": 47.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 27.66
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100120",
+   "date": "2024-11-03",
+   "client": {
+    "email": "client893@exemple.fr",
+    "age": 36.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 42.81
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100121",
+   "date": "2025-04-12",
+   "client": {
+    "email": "client543@exemple.fr",
+    "age": 26.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 25.14
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100122",
+   "date": "2025-04-03",
+   "client": {
+    "email": "client39@exemple.fr",
+    "age": 68.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 20.61
+   },
+   "quantite": 2,
+   "tags": []
+  },
+  {
+   "id": "CMD-100123",
+   "date": "2024-11-25",
+   "client": {
+    "email": "client25@exemple.fr",
+    "age": null
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 18.95
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100124",
+   "date": "2025-08-21",
+   "client": {
+    "email": "client730@exemple.fr",
+    "age": null
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 37.99
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100125",
+   "date": "2025-01-30",
+   "client": {
+    "email": "client661@exemple.fr",
+    "age": 53.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 23.32
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100126",
+   "date": "2024-02-25",
+   "client": {
+    "email": "client175@exemple.fr",
+    "age": 34.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 21.81
+   },
+   "quantite": 6,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100127",
+   "date": "2025-06-19",
+   "client": {
+    "email": "client118@exemple.fr",
+    "age": 34.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 11.76
+   },
+   "quantite": 6,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100128",
+   "date": "2025-02-06",
+   "client": {
+    "email": "client132@exemple.fr",
+    "age": 60.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 31.64
+   },
+   "quantite": 6,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100129",
+   "date": "2025-03-20",
+   "client": {
+    "email": "client789@exemple.fr",
+    "age": 60.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 26.39
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100130",
+   "date": "2025-01-30",
+   "client": {
+    "email": "client688@exemple.fr",
+    "age": 17.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 23.92
+   },
+   "quantite": 2,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100131",
+   "date": "2025-01-22",
+   "client": {
+    "email": "client853@exemple.fr",
+    "age": 48.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 34.44
+   },
+   "quantite": 5,
+   "tags": []
+  },
+  {
+   "id": "CMD-100132",
+   "date": "2024-03-04",
+   "client": {
+    "email": "client103@exemple.fr",
+    "age": null
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 50.58
+   },
+   "quantite": 6,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100133",
+   "date": "2025-01-26",
+   "client": {
+    "email": "client626@exemple.fr",
+    "age": 28.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 48.96
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100134",
+   "date": "2025-07-10",
+   "client": {
+    "email": "client831@exemple.fr",
+    "age": 44.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 44.12
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100135",
+   "date": "2024-07-31",
+   "client": {
+    "email": "client480@exemple.fr",
+    "age": 23.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 25.32
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100136",
+   "date": "2025-02-25",
+   "client": {
+    "email": "client696@exemple.fr",
+    "age": 35.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 20.15
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100137",
+   "date": "2024-01-22",
+   "client": {
+    "email": "client542@exemple.fr",
+    "age": 31.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 14.43
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100138",
+   "date": "2024-08-31",
+   "client": {
+    "email": "client7@exemple.fr",
+    "age": 35.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 19.78
+   },
+   "quantite": 5,
+   "tags": []
+  },
+  {
+   "id": "CMD-100139",
+   "date": "2024-11-01",
+   "client": {
+    "email": "client386@exemple.fr",
+    "age": 40.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 30.38
+   },
+   "quantite": 1,
+   "tags": []
+  },
+  {
+   "id": "CMD-100140",
+   "date": "2025-11-18",
+   "client": {
+    "email": "client235@exemple.fr",
+    "age": 28.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 17.28
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100141",
+   "date": "2024-05-30",
+   "client": {
+    "email": "client76@exemple.fr",
+    "age": 61.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 32.05
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100142",
+   "date": "2024-07-12",
+   "client": {
+    "email": "client536@exemple.fr",
+    "age": 47.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 15.24
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100143",
+   "date": "2024-10-12",
+   "client": {
+    "email": "client836@exemple.fr",
+    "age": 64.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 9.37
+   },
+   "quantite": 2,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100144",
+   "date": "2025-11-25",
+   "client": {
+    "email": "client49@exemple.fr",
+    "age": 39.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 53.17
+   },
+   "quantite": 7,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100145",
+   "date": "2025-08-20",
+   "client": {
+    "email": "client296@exemple.fr",
+    "age": 34.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 21.5
+   },
+   "quantite": 4,
+   "tags": []
+  },
+  {
+   "id": "CMD-100146",
+   "date": "2024-01-25",
+   "client": {
+    "email": "client603@exemple.fr",
+    "age": 64.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 16.68
+   },
+   "quantite": 7,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100147",
+   "date": "2024-06-12",
+   "client": {
+    "email": "client282@exemple.fr",
+    "age": 33.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 13.93
+   },
+   "quantite": 2,
+   "tags": []
+  },
+  {
+   "id": "CMD-100148",
+   "date": "2025-07-29",
+   "client": {
+    "email": "client105@exemple.fr",
+    "age": 39.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 40.29
+   },
+   "quantite": 6,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100149",
+   "date": "2024-02-10",
+   "client": {
+    "email": "client173@exemple.fr",
+    "age": 50.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 78.45
+   },
+   "quantite": 4,
+   "tags": []
+  },
+  {
+   "id": "CMD-100150",
+   "date": "2025-08-21",
+   "client": {
+    "email": "client23@exemple.fr",
+    "age": 25.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 22.6
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100151",
+   "date": "2024-07-15",
+   "client": {
+    "email": "client893@exemple.fr",
+    "age": 50.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 25.77
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100152",
+   "date": "2025-10-04",
+   "client": {
+    "email": "client442@exemple.fr",
+    "age": 49.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 63.44
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100153",
+   "date": "2024-07-24",
+   "client": {
+    "email": "client848@exemple.fr",
+    "age": null
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 8.44
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100154",
+   "date": "2024-10-31",
+   "client": {
+    "email": "client617@exemple.fr",
+    "age": 53.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 118.72
+   },
+   "quantite": 6,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100155",
+   "date": "2025-04-08",
+   "client": {
+    "email": "email-invalide",
+    "age": 58.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 165.81
+   },
+   "quantite": 4,
+   "tags": []
+  },
+  {
+   "id": "CMD-100156",
+   "date": "2024-03-29",
+   "client": {
+    "email": "client848@exemple.fr",
+    "age": 40.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 4.51
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100157",
+   "date": "2025-01-24",
+   "client": {
+    "email": "client234@exemple.fr",
+    "age": 30.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 27.99
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100158",
+   "date": "2024-12-19",
+   "client": {
+    "email": "client163@exemple.fr",
+    "age": 68.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 18.11
+   },
+   "quantite": 5,
+   "tags": []
+  },
+  {
+   "id": "CMD-100159",
+   "date": "2025-07-02",
+   "client": {
+    "email": "client725@exemple.fr",
+    "age": 21.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 24.89
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100160",
+   "date": "2025-11-28",
+   "client": {
+    "email": "client498@exemple.fr",
+    "age": 22.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 22.36
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100161",
+   "date": "2025-04-10",
+   "client": {
+    "email": "client380@exemple.fr",
+    "age": 48.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 52.89
+   },
+   "quantite": 5,
+   "tags": []
+  },
+  {
+   "id": "CMD-100162",
+   "date": "2024-10-13",
+   "client": {
+    "email": "client529@exemple.fr",
+    "age": 62.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 27.69
+   },
+   "quantite": 6,
+   "tags": []
+  },
+  {
+   "id": "CMD-100163",
+   "date": "2024-10-11",
+   "client": {
+    "email": "client871@exemple.fr",
+    "age": 43.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 15.84
+   },
+   "quantite": 7,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100164",
+   "date": "2024-10-19",
+   "client": {
+    "email": "client252@exemple.fr",
+    "age": 54.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 26.56
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100165",
+   "date": "2025-07-23",
+   "client": {
+    "email": "client811@exemple.fr",
+    "age": 15.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 42.96
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100166",
+   "date": "2024-08-12",
+   "client": {
+    "email": "client819@exemple.fr",
+    "age": 35.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 13.08
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100167",
+   "date": "2024-04-26",
+   "client": {
+    "email": "client683@exemple.fr",
+    "age": 17.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 9.47
+   },
+   "quantite": 2,
+   "tags": []
+  },
+  {
+   "id": "CMD-100168",
+   "date": "2024-08-22",
+   "client": {
+    "email": "client142@exemple.fr",
+    "age": 51.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 120.89
+   },
+   "quantite": 6,
+   "tags": []
+  },
+  {
+   "id": "CMD-100169",
+   "date": "2024-01-16",
+   "client": {
+    "email": "client81@exemple.fr",
+    "age": 21.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 19.11
+   },
+   "quantite": 1,
+   "tags": []
+  },
+  {
+   "id": "CMD-100170",
+   "date": "2024-03-15",
+   "client": {
+    "email": "client109@exemple.fr",
+    "age": 24.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 27.22
+   },
+   "quantite": 2,
+   "tags": []
+  },
+  {
+   "id": "CMD-100171",
+   "date": "2024-03-04",
+   "client": {
+    "email": "client632@exemple.fr",
+    "age": 48.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 22.68
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100172",
+   "date": "2025-06-24",
+   "client": {
+    "email": "client360@exemple.fr",
+    "age": 55.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 43.98
+   },
+   "quantite": 6,
+   "tags": []
+  },
+  {
+   "id": "CMD-100173",
+   "date": "2025-05-20",
+   "client": {
+    "email": "client888@exemple.fr",
+    "age": 39.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 103.64
+   },
+   "quantite": 2,
+   "tags": []
+  },
+  {
+   "id": "CMD-100174",
+   "date": "2025-05-02",
+   "client": {
+    "email": "client6@exemple.fr",
+    "age": 48.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 44.97
+   },
+   "quantite": 6,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100175",
+   "date": "2024-11-19",
+   "client": {
+    "email": "client336@exemple.fr",
+    "age": 48.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 10.35
+   },
+   "quantite": 5,
+   "tags": []
+  },
+  {
+   "id": "CMD-100176",
+   "date": "2025-05-16",
+   "client": {
+    "email": "client238@exemple.fr",
+    "age": 38.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 11.37
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100177",
+   "date": "2024-04-22",
+   "client": {
+    "email": "client793@exemple.fr",
+    "age": 27.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 22.66
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100178",
+   "date": "2025-09-22",
+   "client": {
+    "email": "client109@exemple.fr",
+    "age": 48.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 24.83
+   },
+   "quantite": 6,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100179",
+   "date": "2024-12-16",
+   "client": {
+    "email": "client367@exemple.fr",
+    "age": 49.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 8.98
+   },
+   "quantite": 2,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100180",
+   "date": "2025-10-18",
+   "client": {
+    "email": "client780@exemple.fr",
+    "age": 53.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 53.17
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100181",
+   "date": "2024-04-16",
+   "client": {
+    "email": "client874@exemple.fr",
+    "age": 45.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 14.01
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100182",
+   "date": "2024-12-14",
+   "client": {
+    "email": "client824@exemple.fr",
+    "age": 26.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 85.23
+   },
+   "quantite": 8,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100183",
+   "date": "2025-05-02",
+   "client": {
+    "email": "client588@exemple.fr",
+    "age": 50.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 107.17
+   },
+   "quantite": 7,
+   "tags": []
+  },
+  {
+   "id": "CMD-100184",
+   "date": "2024-12-12",
+   "client": {
+    "email": "client147@exemple.fr",
+    "age": 41.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 25.18
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100185",
+   "date": "2024-11-08",
+   "client": {
+    "email": "client87@exemple.fr",
+    "age": 35.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 40.74
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100186",
+   "date": "2024-04-26",
+   "client": {
+    "email": "client370@exemple.fr",
+    "age": 37.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 12.65
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100187",
+   "date": "2024-09-23",
+   "client": {
+    "email": "client431@exemple.fr",
+    "age": 32.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 46.37
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100188",
+   "date": "2024-06-16",
+   "client": {
+    "email": "client463@exemple.fr",
+    "age": 53.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 21.14
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100189",
+   "date": "2024-07-30",
+   "client": {
+    "email": "client45@exemple.fr",
+    "age": 23.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 14.0
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100190",
+   "date": "2025-04-23",
+   "client": {
+    "email": "client608@exemple.fr",
+    "age": 28.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 24.47
+   },
+   "quantite": 2,
+   "tags": []
+  },
+  {
+   "id": "CMD-100191",
+   "date": "2025-03-17",
+   "client": {
+    "email": "client356@exemple.fr",
+    "age": 37.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 21.63
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100192",
+   "date": "2025-03-01",
+   "client": {
+    "email": "client98@exemple.fr",
+    "age": 62.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 23.86
+   },
+   "quantite": 7,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100193",
+   "date": "2024-09-10",
+   "client": {
+    "email": "client823@exemple.fr",
+    "age": 55.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 58.25
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100194",
+   "date": "2025-11-02",
+   "client": {
+    "email": "client321@exemple.fr",
+    "age": 20.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 17.29
+   },
+   "quantite": 4,
+   "tags": []
+  },
+  {
+   "id": "CMD-100195",
+   "date": "2024-03-02",
+   "client": {
+    "email": "client209@exemple.fr",
+    "age": 59.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 100.94
+   },
+   "quantite": 2,
+   "tags": []
+  },
+  {
+   "id": "CMD-100196",
+   "date": "2024-08-27",
+   "client": {
+    "email": "client443@exemple.fr",
+    "age": 59.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 11.85
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100197",
+   "date": "2024-03-23",
+   "client": {
+    "email": "client855@exemple.fr",
+    "age": 26.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 92.83
+   },
+   "quantite": 6,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100198",
+   "date": "2024-08-25",
+   "client": {
+    "email": "client742@exemple.fr",
+    "age": 8.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 14.71
+   },
+   "quantite": 7,
+   "tags": []
+  },
+  {
+   "id": "CMD-100199",
+   "date": "2025-11-04",
+   "client": {
+    "email": "client90@exemple.fr",
+    "age": 40.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 29.94
+   },
+   "quantite": 1,
+   "tags": []
+  },
+  {
+   "id": "CMD-100200",
+   "date": "2024-09-13",
+   "client": {
+    "email": "client618@exemple.fr",
+    "age": null
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 21.26
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100201",
+   "date": "2025-09-28",
+   "client": {
+    "email": "client598@exemple.fr",
+    "age": 62.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 23.56
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100202",
+   "date": "2024-12-12",
+   "client": {
+    "email": "client797@exemple.fr",
+    "age": 30.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 52.51
+   },
+   "quantite": 8,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100203",
+   "date": "2025-05-04",
+   "client": {
+    "email": "client869@exemple.fr",
+    "age": 64.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 85.62
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100204",
+   "date": "2024-11-16",
+   "client": {
+    "email": "client671@exemple.fr",
+    "age": 12.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 68.95
+   },
+   "quantite": 2,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100205",
+   "date": "2024-07-05",
+   "client": {
+    "email": "client589@exemple.fr",
+    "age": 36.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 22.57
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100206",
+   "date": "2025-06-18",
+   "client": {
+    "email": "client318@exemple.fr",
+    "age": 36.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 34.09
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100207",
+   "date": "2025-11-09",
+   "client": {
+    "email": "client809@exemple.fr",
+    "age": 56.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 17.33
+   },
+   "quantite": 4,
+   "tags": []
+  },
+  {
+   "id": "CMD-100208",
+   "date": "2024-07-03",
+   "client": {
+    "email": "client848@exemple.fr",
+    "age": 58.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 14.97
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100209",
+   "date": "2025-06-29",
+   "client": {
+    "email": "client891@exemple.fr",
+    "age": 53.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 13.43
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100210",
+   "date": "2024-07-01",
+   "client": {
+    "email": "client859@exemple.fr",
+    "age": 23.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 22.06
+   },
+   "quantite": 5,
+   "tags": []
+  },
+  {
+   "id": "CMD-100211",
+   "date": "2025-05-16",
+   "client": {
+    "email": "client578@exemple.fr",
+    "age": 52.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 35.68
+   },
+   "quantite": 2,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100212",
+   "date": "2025-07-06",
+   "client": {
+    "email": "client860@exemple.fr",
+    "age": 48.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 7.86
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100213",
+   "date": "2024-11-10",
+   "client": {
+    "email": "client704@exemple.fr",
+    "age": 19.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 29.01
+   },
+   "quantite": 4,
+   "tags": []
+  },
+  {
+   "id": "CMD-100214",
+   "date": "2025-05-30",
+   "client": {
+    "email": "client216@exemple.fr",
+    "age": 14.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 86.59
+   },
+   "quantite": 4,
+   "tags": []
+  },
+  {
+   "id": "CMD-100215",
+   "date": "2024-07-09",
+   "client": {
+    "email": "client29@exemple.fr",
+    "age": 54.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 65.72
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100216",
+   "date": "2024-02-25",
+   "client": {
+    "email": "client882@exemple.fr",
+    "age": 39.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 19.89
+   },
+   "quantite": 8,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100217",
+   "date": "2024-03-08",
+   "client": {
+    "email": "client385@exemple.fr",
+    "age": null
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 11.27
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100218",
+   "date": "2024-11-08",
+   "client": {
+    "email": "client786@exemple.fr",
+    "age": 38.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 41.34
+   },
+   "quantite": 2,
+   "tags": []
+  },
+  {
+   "id": "CMD-100219",
+   "date": "2025-09-23",
+   "client": {
+    "email": "client260@exemple.fr",
+    "age": 46.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 5.92
+   },
+   "quantite": 6,
+   "tags": []
+  },
+  {
+   "id": "CMD-100220",
+   "date": "2024-03-30",
+   "client": {
+    "email": "client325@exemple.fr",
+    "age": 40.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 65.18
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100221",
+   "date": "2024-11-15",
+   "client": {
+    "email": "client741@exemple.fr",
+    "age": 21.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 25.8
+   },
+   "quantite": 5,
+   "tags": []
+  },
+  {
+   "id": "CMD-100222",
+   "date": "2025-05-07",
+   "client": {
+    "email": "client473@exemple.fr",
+    "age": null
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 107.98
+   },
+   "quantite": 1,
+   "tags": []
+  },
+  {
+   "id": "CMD-100223",
+   "date": "2024-05-21",
+   "client": {
+    "email": "client610@exemple.fr",
+    "age": 54.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 8.95
+   },
+   "quantite": 4,
+   "tags": []
+  },
+  {
+   "id": "CMD-100224",
+   "date": "2025-05-20",
+   "client": {
+    "email": "client288@exemple.fr",
+    "age": 37.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 56.98
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100225",
+   "date": "2024-08-02",
+   "client": {
+    "email": "client553@exemple.fr",
+    "age": 37.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 27.93
+   },
+   "quantite": 5,
+   "tags": []
+  },
+  {
+   "id": "CMD-100226",
+   "date": "2025-07-20",
+   "client": {
+    "email": "client438@exemple.fr",
+    "age": 46.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 23.77
+   },
+   "quantite": 10,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100227",
+   "date": "2025-02-09",
+   "client": {
+    "email": "client838@exemple.fr",
+    "age": 26.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 11.49
+   },
+   "quantite": 2,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100228",
+   "date": "2025-01-17",
+   "client": {
+    "email": "client443@exemple.fr",
+    "age": 45.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 45.47
+   },
+   "quantite": 5,
+   "tags": []
+  },
+  {
+   "id": "CMD-100229",
+   "date": "2024-05-03",
+   "client": {
+    "email": "client80@exemple.fr",
+    "age": 24.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 48.1
+   },
+   "quantite": 6,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100230",
+   "date": "2024-11-20",
+   "client": {
+    "email": "client663@exemple.fr",
+    "age": null
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 104.54
+   },
+   "quantite": 10,
+   "tags": []
+  },
+  {
+   "id": "CMD-100231",
+   "date": "2025-08-22",
+   "client": {
+    "email": "client858@exemple.fr",
+    "age": null
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 60.68
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100232",
+   "date": "2024-01-14",
+   "client": {
+    "email": "client794@exemple.fr",
+    "age": 26.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 19.77
+   },
+   "quantite": 6,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100233",
+   "date": "2025-06-14",
+   "client": {
+    "email": "client91@exemple.fr",
+    "age": null
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 14.84
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100234",
+   "date": "2024-12-10",
+   "client": {
+    "email": "client898@exemple.fr",
+    "age": 42.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 11.5
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100235",
+   "date": "2025-05-18",
+   "client": {
+    "email": "client312@exemple.fr",
+    "age": 44.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 84.04
+   },
+   "quantite": 2,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100236",
+   "date": "2025-04-09",
+   "client": {
+    "email": "client750@exemple.fr",
+    "age": 15.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 17.38
+   },
+   "quantite": 2,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100237",
+   "date": "2024-10-29",
+   "client": {
+    "email": "client567@exemple.fr",
+    "age": 33.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 84.45
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100238",
+   "date": "2024-08-04",
+   "client": {
+    "email": "client875@exemple.fr",
+    "age": 47.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 43.27
+   },
+   "quantite": 6,
+   "tags": []
+  },
+  {
+   "id": "CMD-100239",
+   "date": "2025-03-15",
+   "client": {
+    "email": "client307@exemple.fr",
+    "age": 44.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 37.75
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100240",
+   "date": "2024-04-08",
+   "client": {
+    "email": "client547@exemple.fr",
+    "age": 13.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 24.17
+   },
+   "quantite": 1,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100241",
+   "date": "2025-02-12",
+   "client": {
+    "email": "client614@exemple.fr",
+    "age": 44.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 47.58
+   },
+   "quantite": 7,
+   "tags": []
+  },
+  {
+   "id": "CMD-100242",
+   "date": "2024-03-07",
+   "client": {
+    "email": "client139@exemple.fr",
+    "age": 46.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 29.64
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100243",
+   "date": "2025-03-30",
+   "client": {
+    "email": "client698@exemple.fr",
+    "age": 58.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 23.14
+   },
+   "quantite": 6,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100244",
+   "date": "2025-03-16",
+   "client": {
+    "email": "client129@exemple.fr",
+    "age": 32.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 48.77
+   },
+   "quantite": 2,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100245",
+   "date": "2024-02-29",
+   "client": {
+    "email": "client745@exemple.fr",
+    "age": 12.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 27.09
+   },
+   "quantite": 2,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100246",
+   "date": "2025-06-14",
+   "client": {
+    "email": "client114@exemple.fr",
+    "age": 28.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 17.14
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100247",
+   "date": "2024-10-18",
+   "client": {
+    "email": "client162@exemple.fr",
+    "age": 27.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 45.6
+   },
+   "quantite": 4,
+   "tags": []
+  },
+  {
+   "id": "CMD-100248",
+   "date": "2025-07-04",
+   "client": {
+    "email": "client445@exemple.fr",
+    "age": 51.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 28.65
+   },
+   "quantite": 7,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100249",
+   "date": "2024-01-30",
+   "client": {
+    "email": "client164@exemple.fr",
+    "age": 6.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 42.19
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100250",
+   "date": "2024-05-05",
+   "client": {
+    "email": "client69@exemple.fr",
+    "age": 35.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 21.81
+   },
+   "quantite": 2,
+   "tags": []
+  },
+  {
+   "id": "CMD-100251",
+   "date": "2024-12-11",
+   "client": {
+    "email": "client48@exemple.fr",
+    "age": 60.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 12.85
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100252",
+   "date": "2024-05-11",
+   "client": {
+    "email": "client258@exemple.fr",
+    "age": 41.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 100.94
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100253",
+   "date": "2024-08-18",
+   "client": {
+    "email": "client442@exemple.fr",
+    "age": 53.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 88.47
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100254",
+   "date": "2025-04-07",
+   "client": {
+    "email": "client40@exemple.fr",
+    "age": 20.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 55.63
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100255",
+   "date": "2024-04-11",
+   "client": {
+    "email": "client124@exemple.fr",
+    "age": 20.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 22.84
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100256",
+   "date": "2025-04-19",
+   "client": {
+    "email": "client550@exemple.fr",
+    "age": 60.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 24.28
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100257",
+   "date": "2024-03-13",
+   "client": {
+    "email": "client287@exemple.fr",
+    "age": 42.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 78.86
+   },
+   "quantite": 4,
+   "tags": []
+  },
+  {
+   "id": "CMD-100258",
+   "date": "2024-05-02",
+   "client": {
+    "email": "client682@exemple.fr",
+    "age": 42.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 23.39
+   },
+   "quantite": 7,
+   "tags": []
+  },
+  {
+   "id": "CMD-100259",
+   "date": "2025-02-15",
+   "client": {
+    "email": "client756@exemple.fr",
+    "age": 26.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 19.24
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100260",
+   "date": "2025-07-09",
+   "client": {
+    "email": "client28@exemple.fr",
+    "age": 42.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 111.11
+   },
+   "quantite": 7,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100261",
+   "date": "2024-04-29",
+   "client": {
+    "email": "client853@exemple.fr",
+    "age": 26.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 28.98
+   },
+   "quantite": 2,
+   "tags": []
+  },
+  {
+   "id": "CMD-100262",
+   "date": "2024-07-28",
+   "client": {
+    "email": "client615@exemple.fr",
+    "age": 56.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 103.33
+   },
+   "quantite": 2,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100263",
+   "date": "2025-10-09",
+   "client": {
+    "email": "client740@exemple.fr",
+    "age": 76.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 11.26
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100264",
+   "date": "2025-11-23",
+   "client": {
+    "email": "client430@exemple.fr",
+    "age": 47.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 43.07
+   },
+   "quantite": 4,
+   "tags": []
+  },
+  {
+   "id": "CMD-100265",
+   "date": "2025-02-10",
+   "client": {
+    "email": "client1@exemple.fr",
+    "age": 33.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 127.71
+   },
+   "quantite": 5,
+   "tags": []
+  },
+  {
+   "id": "CMD-100266",
+   "date": "2024-11-08",
+   "client": {
+    "email": "client796@exemple.fr",
+    "age": 8.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 30.59
+   },
+   "quantite": 7,
+   "tags": []
+  },
+  {
+   "id": "CMD-100267",
+   "date": "2024-08-30",
+   "client": {
+    "email": "client511@exemple.fr",
+    "age": 19.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 24.91
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100268",
+   "date": "2025-03-04",
+   "client": {
+    "email": "client34@exemple.fr",
+    "age": null
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 13.23
+   },
+   "quantite": 8,
+   "tags": []
+  },
+  {
+   "id": "CMD-100269",
+   "date": "2025-02-17",
+   "client": {
+    "email": "client150@exemple.fr",
+    "age": 28.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 63.92
+   },
+   "quantite": 8,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100270",
+   "date": "2024-07-25",
+   "client": {
+    "email": "client186@exemple.fr",
+    "age": 36.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 17.48
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100271",
+   "date": "2024-01-16",
+   "client": {
+    "email": "client338@exemple.fr",
+    "age": 50.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 28.04
+   },
+   "quantite": 6,
+   "tags": []
+  },
+  {
+   "id": "CMD-100272",
+   "date": "2024-04-16",
+   "client": {
+    "email": "client398@exemple.fr",
+    "age": 60.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 12.63
+   },
+   "quantite": 2,
+   "tags": []
+  },
+  {
+   "id": "CMD-100273",
+   "date": "2025-11-01",
+   "client": {
+    "email": "client385@exemple.fr",
+    "age": 38.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 89.11
+   },
+   "quantite": 4,
+   "tags": []
+  },
+  {
+   "id": "CMD-100274",
+   "date": "2024-10-19",
+   "client": {
+    "email": "client781@exemple.fr",
+    "age": null
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 67.25
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100275",
+   "date": "2024-12-03",
+   "client": {
+    "email": "client848@exemple.fr",
+    "age": 42.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 29.31
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100276",
+   "date": "2024-11-22",
+   "client": {
+    "email": "client611@exemple.fr",
+    "age": 33.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 13.36
+   },
+   "quantite": 2,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100277",
+   "date": "2025-07-01",
+   "client": {
+    "email": "client570@exemple.fr",
+    "age": 34.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 87.81
+   },
+   "quantite": 2,
+   "tags": []
+  },
+  {
+   "id": "CMD-100278",
+   "date": "2024-02-15",
+   "client": {
+    "email": "client777@exemple.fr",
+    "age": 46.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 23.19
+   },
+   "quantite": 1,
+   "tags": []
+  },
+  {
+   "id": "CMD-100279",
+   "date": "2024-02-27",
+   "client": {
+    "email": "client241@exemple.fr",
+    "age": 43.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 13.82
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100280",
+   "date": "2024-07-12",
+   "client": {
+    "email": "client502@exemple.fr",
+    "age": 69.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 8.73
+   },
+   "quantite": 2,
+   "tags": []
+  },
+  {
+   "id": "CMD-100281",
+   "date": "2024-12-06",
+   "client": {
+    "email": "client578@exemple.fr",
+    "age": 47.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 19.06
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100282",
+   "date": "2025-04-14",
+   "client": {
+    "email": "client257@exemple.fr",
+    "age": 56.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 10.82
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100283",
+   "date": "2024-12-09",
+   "client": {
+    "email": "client856@exemple.fr",
+    "age": 27.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 19.38
+   },
+   "quantite": 6,
+   "tags": []
+  },
+  {
+   "id": "CMD-100284",
+   "date": "2024-11-04",
+   "client": {
+    "email": "client212@exemple.fr",
+    "age": 48.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 50.46
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100285",
+   "date": "2025-10-18",
+   "client": {
+    "email": "client54@exemple.fr",
+    "age": 32.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 23.04
+   },
+   "quantite": 1,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100286",
+   "date": "2024-04-22",
+   "client": {
+    "email": "client291@exemple.fr",
+    "age": 46.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 38.44
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100287",
+   "date": "2025-02-04",
+   "client": {
+    "email": "email-invalide",
+    "age": 50.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 18.06
+   },
+   "quantite": 7,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100288",
+   "date": "2025-01-14",
+   "client": {
+    "email": "client337@exemple.fr",
+    "age": 42.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 31.36
+   },
+   "quantite": 4,
+   "tags": []
+  },
+  {
+   "id": "CMD-100289",
+   "date": "2024-11-27",
+   "client": {
+    "email": "client195@exemple.fr",
+    "age": 72.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 114.97
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100290",
+   "date": "2025-07-19",
+   "client": {
+    "email": "client785@exemple.fr",
+    "age": 60.0
+   },
+   "produit": {
+    "categorie": "Sport",
+    "prix": 23.48
+   },
+   "quantite": 4,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100291",
+   "date": "2024-07-05",
+   "client": {
+    "email": "client138@exemple.fr",
+    "age": 56.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 39.22
+   },
+   "quantite": 2,
+   "tags": []
+  },
+  {
+   "id": "CMD-100292",
+   "date": "2025-10-29",
+   "client": {
+    "email": "client143@exemple.fr",
+    "age": 51.0
+   },
+   "produit": {
+    "categorie": "Électronique",
+    "prix": 10.02
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100293",
+   "date": "2024-08-20",
+   "client": {
+    "email": "client809@exemple.fr",
+    "age": 64.0
+   },
+   "produit": {
+    "categorie": "Livres",
+    "prix": 86.84
+   },
+   "quantite": 6,
+   "tags": []
+  },
+  {
+   "id": "CMD-100294",
+   "date": "2025-01-16",
+   "client": {
+    "email": "client289@exemple.fr",
+    "age": 22.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 21.45
+   },
+   "quantite": 6,
+   "tags": []
+  },
+  {
+   "id": "CMD-100295",
+   "date": "2024-12-30",
+   "client": {
+    "email": "client2@exemple.fr",
+    "age": 59.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 62.51
+   },
+   "quantite": 3,
+   "tags": []
+  },
+  {
+   "id": "CMD-100296",
+   "date": "2025-08-17",
+   "client": {
+    "email": "client390@exemple.fr",
+    "age": 28.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 27.49
+   },
+   "quantite": 6,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100297",
+   "date": "2024-11-03",
+   "client": {
+    "email": "client667@exemple.fr",
+    "age": 34.0
+   },
+   "produit": {
+    "categorie": "Beauté",
+    "prix": 45.98
+   },
+   "quantite": 3,
+   "tags": [
+    "promo"
+   ]
+  },
+  {
+   "id": "CMD-100298",
+   "date": "2024-07-18",
+   "client": {
+    "email": "client681@exemple.fr",
+    "age": 48.0
+   },
+   "produit": {
+    "categorie": "Mode",
+    "prix": 47.93
+   },
+   "quantite": 6,
+   "tags": []
+  },
+  {
+   "id": "CMD-100299",
+   "date": "2024-01-16",
+   "client": {
+    "email": "client79@exemple.fr",
+    "age": 57.0
+   },
+   "produit": {
+    "categorie": "Maison",
+    "prix": 21.83
+   },
+   "quantite": 5,
+   "tags": [
+    "promo"
+   ]
+  }
+ ]
+}
